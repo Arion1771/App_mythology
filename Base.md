@@ -3,13 +3,13 @@
 Ce document recense l'intégralité du contenu de `app/src/main/assets/prepopulate.json`.
 **Il doit être régénéré/tenu à jour à chaque ajout, suppression ou renommage touchant la base.**
 
-Total : **627 entités**, **22 lieux**, **61 artéfacts**.
+Total : **689 entités**, **29 lieux**, **63 artéfacts**.
 
 ---
 
 ## Entités
 
-627 entités, groupées par mythologie puis par race.
+689 entités, groupées par mythologie puis par race.
 
 ### Grecque (234)
 
@@ -450,6 +450,56 @@ Total : **627 entités**, **22 lieux**, **61 artéfacts**.
 - Göndul
 - Sigrún
 
+### Hindouisme (36)
+
+#### Dieu (17)
+
+- Agni
+- Ashvins
+- Bouddha
+- Brahma
+- Ganesh
+- Hanuman
+- Indra
+- Kali
+- Kamadeva
+- Kubera
+- Rama
+- Rati
+- Shiva
+- Vamana
+- Vayu
+- Vishnou
+- Yama
+
+#### Géant (1)
+
+- Kumbhakarna
+
+#### Héros (7)
+
+- Arjuna
+- Bhima
+- Kunti
+- Nakula
+- Ravana
+- Sahadeva
+- Yudhishthira
+
+#### Monstre (11)
+
+- Apsaras
+- Asuras
+- Bakasura
+- Jambavan
+- Nagas
+- Rakshasas
+- Surasa
+- Surpanakha
+- Takshaka
+- Uloopi
+- Urvashi
+
 ### Égyptienne (35)
 
 #### Dieu (33)
@@ -493,9 +543,9 @@ Total : **627 entités**, **22 lieux**, **61 artéfacts**.
 - Ammit
 - Ouchebti
 
-### Chinoise (31)
+### Chinoise (33)
 
-#### Dieu (12)
+#### Dieu (13)
 
 - Chang'e
 - Erlang Shen
@@ -508,12 +558,14 @@ Total : **627 entités**, **22 lieux**, **61 artéfacts**.
 - Sun Wukong
 - Xingtian
 - Yu Huang
+- Zhinü
 - Zhong Kui
 
-#### Héros (2)
+#### Héros (3)
 
 - Hua Mulan
 - Jing Wei
+- Niulang
 
 #### Monstre (5)
 
@@ -561,6 +613,61 @@ Total : **627 entités**, **22 lieux**, **61 artéfacts**.
 - Tristan
 - Uther
 - Yvain
+
+### Mésopotamienne (17)
+
+#### Dieu (11)
+
+- Anu
+- Dumuzi
+- Enki
+- Enlil
+- Ereshkigal
+- Ishtar
+- Marduk
+- Nergal
+- Ninurta
+- Shamash
+- Sin
+
+#### Héros (2)
+
+- Enkidou
+- Gilgamesh
+
+#### Monstre (4)
+
+- Humbaba
+- Lamassu
+- Rabisu
+- Tiamat
+
+### Maya (16)
+
+#### Dieu (13)
+
+- Ah Puch
+- Ah-Muzen-Cab
+- Awilix
+- Cabrakan
+- Camazotz
+- Chac
+- Hun Batz
+- Hun Chouen
+- Hurakan
+- Ixchel
+- Ixtab
+- Kinich Ahau
+- Kukulkan
+
+#### Héros (2)
+
+- Hunahpu
+- Xbalanque
+
+#### Monstre (1)
+
+- Nahual
 
 ### Abrahamique (15)
 
@@ -610,57 +717,6 @@ Total : **627 entités**, **22 lieux**, **61 artéfacts**.
 
 - Banshee
 
-### Hindouisme (13)
-
-#### Dieu (10)
-
-- Agni
-- Bouddha
-- Brahma
-- Ganesh
-- Indra
-- Kali
-- Rama
-- Shiva
-- Vamana
-- Vishnou
-
-#### Géant (1)
-
-- Kumbhakarna
-
-#### Héros (1)
-
-- Ravana
-
-#### Monstre (1)
-
-- Bakasura
-
-### Mésopotamienne (13)
-
-#### Dieu (9)
-
-- Anu
-- Enki
-- Enlil
-- Ereshkigal
-- Ishtar
-- Marduk
-- Nergal
-- Shamash
-- Sin
-
-#### Héros (2)
-
-- Enkidou
-- Gilgamesh
-
-#### Monstre (2)
-
-- Humbaba
-- Tiamat
-
 ### Universelle (13)
 
 #### Monstre (1)
@@ -681,25 +737,6 @@ Total : **627 entités**, **22 lieux**, **61 artéfacts**.
 - Taureau
 - Verseau
 - Vierge
-
-### Maya (11)
-
-#### Dieu (10)
-
-- Ah Puch
-- Ah-Muzen-Cab
-- Awilix
-- Cabrakan
-- Camazotz
-- Chac
-- Hun Batz
-- Hun Chouen
-- Ixchel
-- Kukulkan
-
-#### Héros (1)
-
-- Xbalanque
 
 ### Japonaise (9)
 
@@ -834,6 +871,58 @@ Total : **627 entités**, **22 lieux**, **61 artéfacts**.
 - Taranis
 - Teutatès
 
+### Akan (6)
+
+#### Dieu (2)
+
+- Anansi
+- Nyame
+
+#### Monstre (4)
+
+- Adze
+- Mmoatia
+- Obayifo
+- Sasabonsam
+
+### Hmong (6)
+
+#### Dieu (3)
+
+- Ntxwj Nyoog
+- Nyuj Vaj Tuam Teem
+- Xob
+
+#### Héros (1)
+
+- Shee Yee
+
+#### Monstre (2)
+
+- Dab
+- Huab Tais Zaj
+
+### Philippine (6)
+
+#### Monstre (6)
+
+- Aswang
+- Bakunawa
+- Diwata
+- Kapre
+- Manananggal
+- Tikbalang
+
+### Mexicaine (5)
+
+#### Monstre (5)
+
+- Ahogada
+- Chupacabra
+- Cucuy
+- Lechuza
+- Llorona
+
 ### Perse (5)
 
 #### Dieu (4)
@@ -846,6 +935,18 @@ Total : **627 entités**, **22 lieux**, **61 artéfacts**.
 #### Monstre (1)
 
 - Rokh
+
+### Coréenne (4)
+
+#### Héros (1)
+
+- Ungnyeo
+
+#### Monstre (3)
+
+- Dokkaebi
+- Gumiho
+- Haetae
 
 ### Française (3)
 
@@ -880,11 +981,17 @@ Total : **627 entités**, **22 lieux**, **61 artéfacts**.
 
 - Pele
 
+### Taïwanaise (1)
+
+#### Monstre (1)
+
+- Mo-sin-a
+
 ---
 
 ## Lieux
 
-22 lieux, groupés par mythologie puis par quiz (le regroupement utilisé dans le quiz "Lieux" de l'application).
+29 lieux, groupés par mythologie puis par quiz (le regroupement utilisé dans le quiz "Lieux" de l'application ; « Hors quiz » : lieux consultables dans les données mais absents des quiz).
 
 ### Grecque (10)
 
@@ -921,11 +1028,43 @@ Total : **627 entités**, **22 lieux**, **61 artéfacts**.
 - Valhalla
 - Vanaheim
 
+### Hindouisme (2)
+
+#### Hors quiz (2)
+
+- Amaravati
+- Lanka
+
+### Maya (1)
+
+#### Hors quiz (1)
+
+- Xibalba
+
+### Aztèque (1)
+
+#### Hors quiz (1)
+
+- Mictlan
+
+### Akan (1)
+
+#### Hors quiz (1)
+
+- Asamando
+
+### Hmong (2)
+
+#### Hors quiz (2)
+
+- Dab Teb
+- Zaj Teb
+
 ---
 
 ## Artéfacts
 
-61 artéfacts, groupés par mythologie puis par type d'artéfact.
+63 artéfacts, groupés par mythologie puis par type d'artéfact.
 
 ### Grecque (16)
 
@@ -1045,7 +1184,7 @@ Total : **627 entités**, **22 lieux**, **61 artéfacts**.
 
 - Chaudron du Dagda
 
-### Hindouisme (7)
+### Hindouisme (8)
 
 #### Arme (5)
 
@@ -1054,6 +1193,10 @@ Total : **627 entités**, **22 lieux**, **61 artéfacts**.
 - Sudarshana Chakra
 - Trishula
 - Vajra
+
+#### Artefact (1)
+
+- Kalpavriksha
 
 #### Nourriture (1)
 
@@ -1089,6 +1232,12 @@ Total : **627 entités**, **22 lieux**, **61 artéfacts**.
 
 - Xiuhcoatl
 
+### Coréenne (1)
+
+#### Objet magique (1)
+
+- Yeouiju
+
 ---
 
 ## Thèmes du mode Liste
@@ -1102,18 +1251,18 @@ main sur les entités concernées dans `prepopulate.json`.
 |---|---|---|---|
 | Mythologie grecque | 234 | 10 | champ |
 | Mythologie romaine | 73 | 10 | champ |
-| Mythologie hindoue | 13 | 3 | champ |
-| Mythologie chinoise | 31 | 5 | champ |
+| Mythologie hindoue | 36 | 5 | champ |
+| Mythologie chinoise | 33 | 5 | champ |
 | Mythologie shinto | 9 | 3 | champ |
-| Mythologie d'Amérique du Sud | 18 | 3 | champ (Maya, Aztèque — aucune entité Inca en base) |
+| Mythologie d'Amérique du Sud | 23 | 5 | champ (Maya, Aztèque — aucune entité Inca en base) |
 | Mythologie polynésienne | 9 | 3 | champ (Polynésienne, Hawaïenne) |
 | Mythologie inuit | 8 | 3 | champ |
 | Mythologie amazighe | 7 | 3 | champ |
-| Dieux | 295 | 10 | champ |
-| Monstres | 125 | 10 | champ |
-| Héros | 69 | 10 | champ |
-| Artefacts | 61 | 10 | tous les artéfacts |
-| Entités | 627 | 10 | toutes les entités |
+| Dieux | 313 | 10 | champ |
+| Monstres | 159 | 10 | champ |
+| Héros | 79 | 10 | champ |
+| Artefacts | 63 | 10 | tous les artéfacts |
+| Entités | 689 | 10 | toutes les entités |
 | Muses | 12 | 3 | champ (Classiques / Béotiennes) |
 | Olympiens grecs | 14 | 3 | champ |
 | Olympiens romains | 14 | 3 | champ |

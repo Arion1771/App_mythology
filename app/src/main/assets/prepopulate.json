@@ -15,13 +15,13 @@
       "tags": "Destin"
     },
     {
+      "id": 2,
       "name": "9 Muses",
       "mythology": "Grecque",
       "race": "God",
       "godType": "Autre",
       "domain": "Déesses mineures des arts",
       "equivalentName": "9 Camènes",
-      "id": 2,
       "description": "Filles du roi des dieux et d'une Titanide de la mémoire, elles président chacune à un art différent et inspirent poètes et artistes depuis leur montagne sacrée.",
       "popularCulture": "Hercule (Disney)",
       "clue": "Déesses mineures des arts",
@@ -209,13 +209,13 @@
       "tags": "Création"
     },
     {
+      "id": 16,
       "name": "Charon",
       "mythology": "Grecque",
       "race": "God",
       "godType": "Autre",
       "domain": "Dieu des passages et passeur des âmes vers les Enfers",
       "equivalentName": "Charon",
-      "id": 16,
       "description": "Il exige une pièce de monnaie placée dans la bouche des défunts pour accepter de les transporter à travers le fleuve séparant le monde des vivants de celui des morts.",
       "popularCulture": "Smite, Smite 2, Hadès, Percy Jackson",
       "clue": "Dieu des passages et passeur des âmes vers les Enfers",
@@ -1382,11 +1382,11 @@
       "tags": "Animal, Gardien"
     },
     {
+      "id": 104,
       "name": "Échidna",
       "mythology": "Grecque",
       "race": "Monster",
       "monsterType": "Monstre",
-      "id": 104,
       "description": "Moitié femme, moitié serpent, elle vit recluse dans une caverne et donne naissance à la plupart des grands monstres de la mythologie grecque.",
       "clue": "Mère des Monstres, mi-femme mi-serpent",
       "difficulty": 2,
@@ -1978,12 +1978,12 @@
       "tags": "Foudre, Terre"
     },
     {
+      "id": 151,
       "name": "Potamoi",
       "mythology": "Grecque",
       "race": "God",
       "godType": "Autre",
       "domain": "Divinité des Fleuves (Achelous connu)",
-      "id": 151,
       "description": "Ce sont les trois mille fils du grand fleuve primordial, chacun personnifiant un cours d'eau différent du monde connu des Grecs.",
       "clue": "Divinité des Fleuves",
       "difficulty": 2,
@@ -3060,13 +3060,13 @@
       "tags": "Destin"
     },
     {
+      "id": 236,
       "name": "9 Camènes",
       "mythology": "Romaine",
       "race": "Muses",
       "domain": "Équivalent romain des 9 Muses grecques",
       "museType": "Classique",
       "equivalentName": "9 Muses",
-      "id": 236,
       "description": "Ces neuf déesses inspiratrices président chacune à un art différent et sont associées à une source sacrée proche de Rome.",
       "clue": "Équivalent romain des 9 Muses grecques",
       "difficulty": 2,
@@ -3638,12 +3638,12 @@
       "tags": "Destin, Richesse"
     },
     {
+      "id": 278,
       "name": "Janus",
       "mythology": "Romaine",
       "race": "God",
       "godType": "Autre",
       "domain": "Dieu des choix et des portes",
-      "id": 278,
       "description": "Doté de deux visages tournés en sens opposés, il observe simultanément le passé et l'avenir et préside à tous les commencements.",
       "popularCulture": "Smite, Smite 2",
       "clue": "Dieu des choix et des portes",
@@ -3759,12 +3759,12 @@
       "tags": "Mort, Royauté, Terre"
     },
     {
+      "id": 287,
       "name": "Silvanus",
       "mythology": "Romaine",
       "race": "God",
       "godType": "Autre",
       "domain": "Dieu des Forêts",
-      "id": 287,
       "description": "Divinité rustique protégeant les frontières entre terres cultivées et forêts sauvages, il est honoré par les paysans et les bûcherons.",
       "popularCulture": "Smite, Smite 2",
       "clue": "Dieu des Forêts",
@@ -3798,12 +3798,12 @@
       "tags": "Artisanat, Foudre, Royauté, Terre"
     },
     {
+      "id": 290,
       "name": "Terminus",
       "mythology": "Romaine",
       "race": "God",
       "godType": "Autre",
       "domain": "Dieu des Frontières",
-      "id": 290,
       "description": "Représenté par une simple borne de pierre, il refuse traditionnellement de céder sa place, même face au roi des dieux, selon une légende fondatrice.",
       "clue": "Dieu des Frontières",
       "difficulty": 2,
@@ -3992,12 +3992,12 @@
       "tags": "Eau"
     },
     {
+      "id": 305,
       "name": "Coelus",
       "mythology": "Romaine",
       "race": "God",
       "godType": "Primordial",
       "domain": "Personnification latine du ciel",
-      "id": 305,
       "description": "Personnification de la voûte céleste, il est le père de nombreuses divinités primordiales selon certaines généalogies latines.",
       "clue": "Personnification latine du ciel",
       "difficulty": 3,
@@ -4032,11 +4032,11 @@
       "tags": "Gardien, Mort"
     },
     {
+      "id": 308,
       "name": "Fenrir",
       "mythology": "Nordique",
       "race": "Monster",
       "monsterType": "Loup",
-      "id": 308,
       "description": "Les dieux, redoutant sa force grandissante, le ligotèrent avec un lien magique forgé par des nains, non sans qu'il n'arrache le bras du dieu qui accepta de placer sa main dans sa gueule en gage de confiance.",
       "popularCulture": "Smite, Smite 2, God of War, Assassin's Creed Valhalla, Magnus Chase",
       "clue": "Loup géant fils de Loki, enchaîné par les dieux",
@@ -4086,11 +4086,11 @@
       "tags": "Guerre, Mort, Royauté"
     },
     {
+      "id": 312,
       "name": "Jormungandr",
       "mythology": "Nordique",
       "race": "Monster",
       "monsterType": "Serpent",
-      "id": 312,
       "description": "Sa taille est si grande qu'il encercle le monde des hommes en se mordant la queue.",
       "popularCulture": "Smite, Smite 2, God of War Ragnarök, Magnus Chase",
       "clue": "Serpent monde, fils de Loki, encercle Midgard",
@@ -4217,11 +4217,11 @@
       "tags": "Gardien, Mort"
     },
     {
+      "id": 322,
       "name": "Eikthyrnir",
       "mythology": "Nordique",
       "race": "Monster",
       "monsterType": "Cerf",
-      "id": 322,
       "description": "Il broute le feuillage de l'arbre-monde, et l'eau qui s'écoule de ses bois alimente l'une des sources souterraines.",
       "clue": "Cerf au sommet de l'Yggdrasil, ses cornes ruissellent d'eau",
       "difficulty": 2,
@@ -4267,33 +4267,33 @@
       "tags": "Destin, Royauté"
     },
     {
+      "id": 326,
       "name": "Garm",
       "mythology": "Nordique",
       "race": "Monster",
       "monsterType": "Chien",
-      "id": 326,
       "description": "Il est destiné à s'affronter avec un dieu lors du crépuscule des dieux, un combat où les deux adversaires périront.",
       "clue": "Chien gardien de Helheim",
       "difficulty": 2,
       "tags": "Animal, Gardien, Guerre"
     },
     {
+      "id": 327,
       "name": "Hati",
       "mythology": "Nordique",
       "race": "Monster",
       "monsterType": "Loup",
-      "id": 327,
       "description": "Il est destiné à rattraper sa proie céleste au moment du crépuscule des dieux.",
       "clue": "Loup fils de Fenrir, pourchasse la lune",
       "difficulty": 2,
       "tags": "Animal, Ciel, Nuit"
     },
     {
+      "id": 328,
       "name": "Huginn",
       "mythology": "Nordique",
       "race": "Monster",
       "monsterType": "Corbeau",
-      "id": 328,
       "description": "Il parcourt le monde chaque jour aux côtés d'un autre oiseau identique et rapporte ce qu'il voit à son maître.",
       "popularCulture": "God of War, Magnus Chase",
       "clue": "Corbeau d'Odin représentant la pensée",
@@ -4339,11 +4339,11 @@
       "tags": "Magie, Royauté, Sagesse"
     },
     {
+      "id": 332,
       "name": "Muninn",
       "mythology": "Nordique",
       "race": "Monster",
       "monsterType": "Corbeau",
-      "id": 332,
       "description": "Il parcourt le monde chaque jour aux côtés d'un autre oiseau identique et rapporte ce qu'il voit à son maître.",
       "popularCulture": "God of War, Magnus Chase",
       "clue": "Corbeau d'Odin représentant la mémoire",
@@ -4351,11 +4351,11 @@
       "tags": "Animal, Jour"
     },
     {
+      "id": 333,
       "name": "Nidhogg",
       "mythology": "Nordique",
       "race": "Monster",
       "monsterType": "Dragon",
-      "id": 333,
       "description": "Il se nourrit des cadavres des damnés et échange des insultes avec un aigle perché au sommet de l'arbre-monde, par l'intermédiaire d'un messager.",
       "popularCulture": "Nidhogg",
       "clue": "Dragon qui ronge les racines de l'Yggdrasil",
@@ -4377,11 +4377,11 @@
       "tags": "Eau, Vent"
     },
     {
+      "id": 335,
       "name": "Ratatoskr",
       "mythology": "Nordique",
       "race": "Monster",
       "monsterType": "Écureuil",
-      "id": 335,
       "description": "Il fait la navette entre la cime et les racines de l'arbre-monde, portant des insultes entre un aigle et un serpent qui se détestent.",
       "popularCulture": "Smite, Smite 2, God of War, Magnus Chase",
       "clue": "Écureuil messager de l'Yggdrasil",
@@ -4416,22 +4416,22 @@
       "tags": "Chasse, Terre"
     },
     {
+      "id": 338,
       "name": "Skoll",
       "mythology": "Nordique",
       "race": "Monster",
       "monsterType": "Loup",
-      "id": 338,
       "description": "Il est destiné à rattraper sa proie céleste au moment du crépuscule des dieux.",
       "clue": "Loup fils de Fenrir, pourchasse le soleil",
       "difficulty": 2,
       "tags": "Animal, Ciel, Soleil"
     },
     {
+      "id": 339,
       "name": "Sleipnir",
       "mythology": "Nordique",
       "race": "Monster",
       "monsterType": "Cheval",
-      "id": 339,
       "description": "Le plus rapide de tous les chevaux, il est capable de voyager entre les mondes, y compris jusqu'au royaume des morts.",
       "popularCulture": "God of War Ragnarök, Assassin's Creed Valhalla, Magnus Chase",
       "clue": "Cheval à huit pattes d'Odin, fils de Loki",
@@ -4465,11 +4465,11 @@
       "tags": "Terre"
     },
     {
+      "id": 342,
       "name": "Vidofnir",
       "mythology": "Nordique",
       "race": "Monster",
       "monsterType": "Faucon",
-      "id": 342,
       "description": "Il se dresse au sommet de l'arbre-monde, au-dessus d'un aigle qui y a également élu domicile.",
       "clue": "Faucon perché au sommet de l'Yggdrasil",
       "difficulty": 2,
@@ -4489,48 +4489,48 @@
       "tags": "Guerre, Magie"
     },
     {
+      "id": 344,
       "name": "Dain",
       "mythology": "Nordique",
       "race": "Monster",
       "monsterType": "Cerf",
       "description": "L'un des quatre cerfs de l'Yggdrasil, 'celui qui est mort'",
-      "id": 344,
       "clue": "L'un des quatre cerfs de l'Yggdrasil",
       "difficulty": 3,
       "tags": "Animal, Mort",
       "listThemes": "Monstres de l'arbre monde"
     },
     {
+      "id": 345,
       "name": "Duneyr",
       "mythology": "Nordique",
       "race": "Monster",
       "monsterType": "Cerf",
       "description": "L'un des quatre cerfs de l'Yggdrasil, 'celui qui a les oreilles recouvertes de duvet'",
-      "id": 345,
       "clue": "L'un des quatre cerfs de l'Yggdrasil",
       "difficulty": 3,
       "tags": "Animal",
       "listThemes": "Monstres de l'arbre monde"
     },
     {
+      "id": 346,
       "name": "Durathror",
       "mythology": "Nordique",
       "race": "Monster",
       "monsterType": "Cerf",
       "description": "L'un des quatre cerfs de l'Yggdrasil, 'celui qui a sommeil'",
-      "id": 346,
       "clue": "L'un des quatre cerfs de l'Yggdrasil",
       "difficulty": 3,
       "tags": "Animal",
       "listThemes": "Monstres de l'arbre monde"
     },
     {
+      "id": 347,
       "name": "Dvalin",
       "mythology": "Nordique",
       "race": "Monster",
       "monsterType": "Cerf",
       "description": "L'un des quatre cerfs de l'Yggdrasil, 'celui qui est lent'",
-      "id": 347,
       "clue": "L'un des quatre cerfs de l'Yggdrasil",
       "difficulty": 3,
       "tags": "Animal",
@@ -4559,11 +4559,11 @@
       "tags": "Guerre"
     },
     {
+      "id": 350,
       "name": "Hraesvelgr",
       "mythology": "Nordique",
       "race": "Monster",
       "monsterType": "Aigle",
-      "id": 350,
       "description": "Le battement de ses ailes est à l'origine des vents qui soufflent sur le monde des hommes.",
       "popularCulture": "Final Fantasy XIV",
       "clue": "Aigle géant perché au sommet de l'Yggdrasil",
@@ -4583,23 +4583,23 @@
       "tags": "Amour, Guerre"
     },
     {
+      "id": 352,
       "name": "Tanngnjóstr",
       "mythology": "Nordique",
       "race": "Monster",
       "monsterType": "Bouc",
       "description": "Bouc de Thor, 'celui qui fait grincer ses dents'",
-      "id": 352,
       "clue": "Bouc de Thor",
       "difficulty": 3,
       "tags": "Animal"
     },
     {
+      "id": 353,
       "name": "Tanngrisnir",
       "mythology": "Nordique",
       "race": "Monster",
       "monsterType": "Bouc",
       "description": "Bouc de Thor, 'celui qui grogne'",
-      "id": 353,
       "clue": "Bouc de Thor",
       "difficulty": 3,
       "tags": "Animal"
@@ -5631,6 +5631,30 @@
     },
     {
       "id": 437,
+      "name": "Zhinü",
+      "mythology": "Chinoise",
+      "race": "God",
+      "domain": "Déesse du tissage, la Tisserande céleste",
+      "description": "Elle tisse les nuages colorés du ciel ; séparée de son époux mortel par la Voie lactée, elle ne le retrouve qu'une nuit par an sur un pont formé par des pies, ce que célèbre la fête du Qixi.",
+      "popularCulture": "Winston Chu vs. the Whimsies",
+      "clue": "Tisserande céleste, étoile Véga",
+      "difficulty": 3,
+      "tags": "Amour, Artisanat, Ciel, Nuit"
+    },
+    {
+      "id": 438,
+      "name": "Niulang",
+      "mythology": "Chinoise",
+      "race": "Heroes",
+      "story": "Bouvier orphelin qui épouse la Tisserande céleste",
+      "description": "Conseillé par son vieux bœuf, il cache les vêtements de la Tisserande venue se baigner sur terre ; devenu l'étoile Altaïr, il porte leurs deux enfants dans des paniers suspendus à une palanche.",
+      "popularCulture": "Winston Chu vs. the Whimsies",
+      "clue": "Bouvier amoureux de la Tisserande, étoile Altaïr",
+      "difficulty": 3,
+      "tags": "Amour, Animal, Ciel, Humain"
+    },
+    {
+      "id": 439,
       "name": "Dagda",
       "mythology": "Celtique Irlandaise",
       "race": "God",
@@ -5642,7 +5666,7 @@
       "tags": "Fertilité"
     },
     {
-      "id": 438,
+      "id": 440,
       "name": "Morrigan",
       "mythology": "Celtique Irlandaise",
       "race": "God",
@@ -5654,7 +5678,7 @@
       "tags": "Guerre, Jour, Mort"
     },
     {
-      "id": 439,
+      "id": 441,
       "name": "Banshee",
       "mythology": "Celtique Irlandaise",
       "race": "Monster",
@@ -5666,7 +5690,7 @@
       "tags": "Mort"
     },
     {
-      "id": 440,
+      "id": 442,
       "name": "Brigit",
       "mythology": "Celtique Irlandaise",
       "race": "God",
@@ -5677,7 +5701,7 @@
       "tags": "Arts, Guérison, Magie"
     },
     {
-      "id": 441,
+      "id": 443,
       "name": "Eithne",
       "mythology": "Celtique Irlandaise",
       "race": "God",
@@ -5688,7 +5712,7 @@
       "tags": "Arts, Guerre, Prophétie"
     },
     {
-      "id": 442,
+      "id": 444,
       "name": "Ériu",
       "mythology": "Celtique Irlandaise",
       "race": "God",
@@ -5699,7 +5723,7 @@
       "tags": "Royauté, Terre"
     },
     {
-      "id": 443,
+      "id": 445,
       "name": "Étain",
       "mythology": "Celtique Irlandaise",
       "race": "God",
@@ -5710,7 +5734,7 @@
       "tags": "Eau"
     },
     {
-      "id": 444,
+      "id": 446,
       "name": "Goibniu",
       "mythology": "Celtique Irlandaise",
       "race": "God",
@@ -5721,7 +5745,7 @@
       "tags": "Artisanat"
     },
     {
-      "id": 445,
+      "id": 447,
       "name": "Lugh",
       "mythology": "Celtique Irlandaise",
       "race": "God",
@@ -5733,7 +5757,7 @@
       "tags": "Amour, Guerre, Sagesse, Soleil"
     },
     {
-      "id": 446,
+      "id": 448,
       "name": "Midir",
       "mythology": "Celtique Irlandaise",
       "race": "God",
@@ -5744,7 +5768,7 @@
       "tags": "Arts, Royauté"
     },
     {
-      "id": 447,
+      "id": 449,
       "name": "Nuada",
       "mythology": "Celtique Irlandaise",
       "race": "God",
@@ -5756,7 +5780,7 @@
       "tags": "Guerre, Royauté, Richesse"
     },
     {
-      "id": 448,
+      "id": 450,
       "name": "Ogma",
       "mythology": "Celtique Irlandaise",
       "race": "God",
@@ -5767,7 +5791,7 @@
       "tags": "Arts, Ciel, Guerre, Magie, Nuit"
     },
     {
-      "id": 449,
+      "id": 451,
       "name": "Cu Chulainn",
       "mythology": "Celtique Irlandaise",
       "race": "Heroes",
@@ -5780,7 +5804,7 @@
       "tags": "Guerre, Humain"
     },
     {
-      "id": 450,
+      "id": 452,
       "name": "Cliodhna",
       "mythology": "Celtique Irlandaise",
       "race": "God",
@@ -5792,7 +5816,7 @@
       "tags": "Amour, Arts, Royauté"
     },
     {
-      "id": 451,
+      "id": 453,
       "name": "Ah-Muzen-Cab",
       "mythology": "Maya",
       "race": "God",
@@ -5804,7 +5828,7 @@
       "tags": "Animal"
     },
     {
-      "id": 452,
+      "id": 454,
       "name": "Chac",
       "mythology": "Maya",
       "race": "God",
@@ -5816,7 +5840,7 @@
       "tags": "Foudre"
     },
     {
-      "id": 453,
+      "id": 455,
       "name": "Kukulkan",
       "mythology": "Maya",
       "race": "God",
@@ -5828,7 +5852,7 @@
       "tags": "Animal, Vent"
     },
     {
-      "id": 454,
+      "id": 456,
       "name": "Ah Puch",
       "mythology": "Maya",
       "race": "God",
@@ -5840,7 +5864,7 @@
       "tags": "Mort, Terre"
     },
     {
-      "id": 455,
+      "id": 457,
       "name": "Awilix",
       "mythology": "Maya",
       "race": "God",
@@ -5852,7 +5876,7 @@
       "tags": "Nuit, Royauté, Terre, Lune"
     },
     {
-      "id": 456,
+      "id": 458,
       "name": "Cabrakan",
       "mythology": "Maya",
       "race": "God",
@@ -5864,7 +5888,7 @@
       "tags": "Ruse, Terre"
     },
     {
-      "id": 457,
+      "id": 459,
       "name": "Camazotz",
       "mythology": "Maya",
       "race": "God",
@@ -5876,7 +5900,7 @@
       "tags": "Animal"
     },
     {
-      "id": 458,
+      "id": 460,
       "name": "Hun Batz",
       "mythology": "Maya",
       "race": "God",
@@ -5888,7 +5912,7 @@
       "tags": "Arts"
     },
     {
-      "id": 459,
+      "id": 461,
       "name": "Hun Chouen",
       "mythology": "Maya",
       "race": "God",
@@ -5899,7 +5923,7 @@
       "tags": "Arts"
     },
     {
-      "id": 460,
+      "id": 462,
       "name": "Ixchel",
       "mythology": "Maya",
       "race": "God",
@@ -5911,7 +5935,7 @@
       "tags": "Animal, Eau, Guérison, Nuit, Lune"
     },
     {
-      "id": 461,
+      "id": 463,
       "name": "Xbalanque",
       "mythology": "Maya",
       "race": "Heroes",
@@ -5924,7 +5948,66 @@
       "tags": "Mort, Ombres"
     },
     {
-      "id": 462,
+      "id": 464,
+      "name": "Hurakan",
+      "mythology": "Maya",
+      "race": "God",
+      "domain": "Dieu du vent, de la tempête et du feu",
+      "description": "Dieu créateur du Popol Vuh, il déchaîne le déluge qui anéantit les premiers hommes, faits de bois ; son nom aurait donné le mot « ouragan ».",
+      "popularCulture": "Storm Runner",
+      "clue": "Dieu maya de la tempête",
+      "difficulty": 2,
+      "tags": "Création, Eau, Foudre, Vent"
+    },
+    {
+      "id": 465,
+      "name": "Ixtab",
+      "mythology": "Maya",
+      "race": "God",
+      "domain": "Déesse des pendus",
+      "description": "D'après un chroniqueur espagnol du XVIe siècle, elle venait chercher ceux qui s'étaient pendus pour les conduire dans un paradis de repos ; les historiens doutent aujourd'hui qu'une telle déesse ait réellement été vénérée par les anciens Mayas.",
+      "popularCulture": "Storm Runner",
+      "clue": "Déesse maya des pendus",
+      "difficulty": 3,
+      "tags": "Mort"
+    },
+    {
+      "id": 466,
+      "name": "Kinich Ahau",
+      "mythology": "Maya",
+      "race": "God",
+      "domain": "Dieu du soleil",
+      "description": "Son nom signifie « seigneur au visage solaire » ; parfois vu comme l'aspect diurne du dieu Itzamna, il traverse le ciel le jour et deviendrait jaguar la nuit pour parcourir le monde souterrain. Les grands temples d'Izamal lui étaient consacrés.",
+      "clue": "Dieu maya du soleil",
+      "difficulty": 3,
+      "tags": "Animal, Jour, Soleil"
+    },
+    {
+      "id": 467,
+      "name": "Hunahpu",
+      "mythology": "Maya",
+      "race": "Heroes",
+      "ascendantName": "Hun Hunahpu",
+      "story": "L'un des Jumeaux Héros du Popol Vuh, frère de Xbalanque",
+      "description": "Décapité par un dieu chauve-souris lors des épreuves de Xibalba, il est sauvé par son frère ; après leur victoire sur les seigneurs des enfers, il devient le soleil.",
+      "clue": "Jumeau héros devenu le soleil",
+      "difficulty": 3,
+      "tags": "Mort, Soleil"
+    },
+    {
+      "id": 468,
+      "name": "Nahual",
+      "mythology": "Maya",
+      "race": "Monster",
+      "monsterType": "Sorcier métamorphe",
+      "description": "Ce sorcier peut prendre la forme d'un animal, souvent un jaguar, un chien ou un coyote ; le mot désigne aussi l'animal-esprit lié à chaque personne dès sa naissance.",
+      "popularCulture": "Storm Runner",
+      "clue": "Sorcier capable de se changer en animal",
+      "difficulty": 2,
+      "tags": "Animal, Magie, Nuit"
+    },
+    {
+      "id": 469,
       "name": "Amaterasu",
       "mythology": "Shinto",
       "race": "God",
@@ -5937,7 +6020,7 @@
       "tags": "Arts, Nuit, Soleil"
     },
     {
-      "id": 463,
+      "id": 470,
       "name": "Izanagi",
       "mythology": "Shinto",
       "race": "God",
@@ -5949,7 +6032,7 @@
       "tags": "Eau, Création"
     },
     {
-      "id": 464,
+      "id": 471,
       "name": "Izanami",
       "mythology": "Shinto",
       "race": "God",
@@ -5961,7 +6044,7 @@
       "tags": "Feu, Mort, Terre, Création"
     },
     {
-      "id": 465,
+      "id": 472,
       "name": "Susanoo",
       "mythology": "Shinto",
       "race": "God",
@@ -5974,7 +6057,7 @@
       "tags": "Animal, Ciel, Eau"
     },
     {
-      "id": 466,
+      "id": 473,
       "name": "Tsukuyomi",
       "mythology": "Shinto",
       "race": "God",
@@ -5987,7 +6070,7 @@
       "tags": "Jour, Nuit, Lune"
     },
     {
-      "id": 467,
+      "id": 474,
       "name": "Fujin",
       "mythology": "Shinto",
       "race": "God",
@@ -5999,7 +6082,7 @@
       "tags": "Vent"
     },
     {
-      "id": 468,
+      "id": 475,
       "name": "Inari",
       "mythology": "Shinto",
       "race": "God",
@@ -6010,7 +6093,7 @@
       "tags": "Fertilité"
     },
     {
-      "id": 469,
+      "id": 476,
       "name": "Raijin",
       "mythology": "Shinto",
       "race": "God",
@@ -6022,7 +6105,7 @@
       "tags": "Foudre, Vent"
     },
     {
-      "id": 470,
+      "id": 477,
       "name": "Hachiman",
       "mythology": "Shinto",
       "race": "God",
@@ -6034,7 +6117,7 @@
       "tags": "Gardien, Guerre"
     },
     {
-      "id": 471,
+      "id": 478,
       "name": "Bouddha",
       "mythology": "Hindouisme",
       "race": "God",
@@ -6046,7 +6129,7 @@
       "tags": "Gardien, Mort, Terre"
     },
     {
-      "id": 472,
+      "id": 479,
       "name": "Agni",
       "mythology": "Hindouisme",
       "race": "God",
@@ -6058,7 +6141,7 @@
       "tags": "Ciel, Feu, Messager"
     },
     {
-      "id": 473,
+      "id": 480,
       "name": "Brahma",
       "mythology": "Hindouisme",
       "race": "God",
@@ -6070,7 +6153,7 @@
       "tags": "Royauté, Création"
     },
     {
-      "id": 474,
+      "id": 481,
       "name": "Ganesh",
       "mythology": "Hindouisme",
       "race": "God",
@@ -6083,7 +6166,7 @@
       "tags": "Sagesse"
     },
     {
-      "id": 475,
+      "id": 482,
       "name": "Indra",
       "mythology": "Hindouisme",
       "race": "God",
@@ -6095,7 +6178,7 @@
       "tags": "Animal, Ciel, Guerre, Royauté, Sagesse"
     },
     {
-      "id": 476,
+      "id": 483,
       "name": "Kali",
       "mythology": "Hindouisme",
       "race": "God",
@@ -6107,7 +6190,7 @@
       "tags": "Mort"
     },
     {
-      "id": 477,
+      "id": 484,
       "name": "Shiva",
       "mythology": "Hindouisme",
       "race": "God",
@@ -6119,7 +6202,7 @@
       "tags": "Arts"
     },
     {
-      "id": 478,
+      "id": 485,
       "name": "Vishnou",
       "mythology": "Hindouisme",
       "race": "God",
@@ -6131,7 +6214,7 @@
       "tags": "Gardien, Terre"
     },
     {
-      "id": 479,
+      "id": 486,
       "name": "Bakasura",
       "mythology": "Hindouisme",
       "race": "Monster",
@@ -6143,7 +6226,7 @@
       "tags": "Animal"
     },
     {
-      "id": 480,
+      "id": 487,
       "name": "Kumbhakarna",
       "mythology": "Hindouisme",
       "race": "Giant",
@@ -6156,7 +6239,7 @@
       "tags": "Guerre"
     },
     {
-      "id": 481,
+      "id": 488,
       "name": "Rama",
       "mythology": "Hindouisme",
       "race": "God",
@@ -6169,7 +6252,7 @@
       "tags": "Guerre, Royauté"
     },
     {
-      "id": 482,
+      "id": 489,
       "name": "Ravana",
       "mythology": "Hindouisme",
       "race": "Heroes",
@@ -6183,7 +6266,7 @@
       "tags": "Guerre, Royauté"
     },
     {
-      "id": 483,
+      "id": 490,
       "name": "Vamana",
       "mythology": "Hindouisme",
       "race": "God",
@@ -6195,32 +6278,317 @@
       "tags": "Terre, Ciel"
     },
     {
-      "id": 484,
+      "id": 491,
+      "name": "Hanuman",
+      "mythology": "Hindouisme",
+      "race": "God",
+      "domain": "Dieu-singe de la force et de la dévotion",
+      "fatherName": "Vayu",
+      "description": "Fils du dieu du vent, il franchit l'océan d'un seul bond jusqu'à Lanka pour retrouver Sita, puis rapporte une montagne entière afin de sauver le frère blessé de Rama.",
+      "popularCulture": "Aru Shah",
+      "clue": "Dieu-singe, fidèle allié de Rama",
+      "difficulty": 3,
+      "tags": "Animal, Guerre, Vent"
+    },
+    {
+      "id": 492,
+      "name": "Kubera",
+      "mythology": "Hindouisme",
+      "race": "God",
+      "domain": "Dieu des richesses, gardien des trésors de la terre",
+      "description": "Roi des yakshas et gardien du nord, il régnait sur la cité d'or de Lanka avant d'en être chassé par son demi-frère Ravana, qui lui vola aussi son char volant.",
+      "popularCulture": "Aru Shah",
+      "clue": "Dieu des richesses, dépossédé de Lanka par Ravana",
+      "difficulty": 3,
+      "tags": "Gardien, Richesse, Royauté"
+    },
+    {
+      "id": 493,
+      "name": "Kamadeva",
+      "mythology": "Hindouisme",
+      "race": "God",
+      "domain": "Dieu de l'amour et du désir",
+      "description": "Armé d'un arc de canne à sucre tendu d'une corde d'abeilles et de flèches fleuries, il fut réduit en cendres par le troisième œil de Shiva, qu'il avait osé viser pour le rendre amoureux de Parvati.",
+      "popularCulture": "Aru Shah",
+      "clue": "Dieu de l'amour à l'arc de canne à sucre",
+      "difficulty": 3,
+      "tags": "Amour, Sentiments"
+    },
+    {
+      "id": 494,
+      "name": "Rati",
+      "mythology": "Hindouisme",
+      "race": "God",
+      "domain": "Déesse du désir et de la volupté",
+      "description": "Épouse inséparable du dieu de l'amour, elle obtint par ses supplications qu'il renaisse après avoir été réduit en cendres par Shiva.",
+      "popularCulture": "Aru Shah",
+      "clue": "Déesse du désir, épouse de Kamadeva",
+      "difficulty": 3,
+      "tags": "Amour, Sentiments"
+    },
+    {
+      "id": 495,
+      "name": "Yama",
+      "mythology": "Hindouisme",
+      "race": "God",
+      "domain": "Dieu de la mort et juge des défunts",
+      "description": "Premier mortel à avoir connu la mort, il règne depuis sur le royaume des défunts, monté sur un buffle et armé d'un lacet pour emporter les âmes.",
+      "popularCulture": "Aru Shah",
+      "clue": "Dieu hindou de la mort, monté sur un buffle",
+      "difficulty": 2,
+      "tags": "Animal, Justice, Mort"
+    },
+    {
+      "id": 496,
+      "name": "Vayu",
+      "mythology": "Hindouisme",
+      "race": "God",
+      "domain": "Dieu du vent et du souffle vital",
+      "description": "Père spirituel du dieu-singe Hanuman et du puissant Bhima, il retira tout l'air du monde pour venger son fils blessé par Indra, jusqu'à ce que les dieux cèdent.",
+      "popularCulture": "Aru Shah",
+      "clue": "Dieu hindou du vent",
+      "difficulty": 2,
+      "tags": "Ciel, Vent"
+    },
+    {
+      "id": 497,
+      "name": "Ashvins",
+      "mythology": "Hindouisme",
+      "race": "God",
+      "domain": "Jumeaux divins de la médecine et de l'aube",
+      "description": "Cavaliers jumeaux qui précèdent l'aurore sur leur char doré, ils soignent les dieux comme les hommes et rendirent sa jeunesse au vieux sage Chyavana.",
+      "popularCulture": "Aru Shah",
+      "clue": "Jumeaux guérisseurs, médecins des dieux",
+      "difficulty": 3,
+      "tags": "Guérison, Jour"
+    },
+    {
+      "id": 498,
+      "name": "Kunti",
+      "mythology": "Hindouisme",
+      "race": "Heroes",
+      "story": "Mère des trois aînés Pandava, conçus grâce à un mantra qui lui permet d'appeler un dieu pour avoir un enfant",
+      "description": "Encore jeune fille, elle teste le mantra en invoquant le dieu du soleil et met au monde Karna, qu'elle abandonne au fil d'un fleuve dans un panier.",
+      "popularCulture": "Aru Shah",
+      "clue": "Mère des Pandava",
+      "difficulty": 3,
+      "tags": "Humain, Soleil"
+    },
+    {
+      "id": 499,
+      "name": "Yudhishthira",
+      "mythology": "Hindouisme",
+      "race": "Heroes",
+      "ascendantName": "Yama",
+      "motherName": "Kunti",
+      "story": "Aîné des frères Pandava, roi réputé pour sa droiture",
+      "description": "Passionné de dés, il perd au jeu son royaume, ses frères et leur épouse commune Draupadi, ce qui condamne les Pandava à treize ans d'exil.",
+      "popularCulture": "Aru Shah",
+      "clue": "Aîné des Pandava, roi juste",
+      "difficulty": 3,
+      "tags": "Humain, Justice, Royauté"
+    },
+    {
+      "id": 500,
+      "name": "Bhima",
+      "mythology": "Hindouisme",
+      "race": "Heroes",
+      "ascendantName": "Vayu",
+      "motherName": "Kunti",
+      "story": "Deuxième des frères Pandava, d'une force colossale",
+      "description": "Armé d'une massue et doté d'un appétit aussi démesuré que sa force, il terrasse de nombreux rakshasas et brise la cuisse de Duryodhana lors de leur duel final.",
+      "popularCulture": "Aru Shah",
+      "clue": "Pandava à la force colossale, armé d'une massue",
+      "difficulty": 3,
+      "tags": "Guerre, Humain"
+    },
+    {
+      "id": 501,
+      "name": "Arjuna",
+      "mythology": "Hindouisme",
+      "race": "Heroes",
+      "ascendantName": "Indra",
+      "motherName": "Kunti",
+      "story": "Troisième des frères Pandava, le plus grand archer du Mahabharata",
+      "description": "Hésitant à combattre ses propres cousins au début de la bataille de Kurukshetra, il reçoit de Krishna, son cocher, l'enseignement de la Bhagavad-Gita.",
+      "popularCulture": "Aru Shah, Fate/Grand Order",
+      "clue": "Archer Pandava, héros du Mahabharata",
+      "difficulty": 3,
+      "tags": "Chasse, Guerre, Humain"
+    },
+    {
+      "id": 502,
+      "name": "Nakula",
+      "mythology": "Hindouisme",
+      "race": "Heroes",
+      "ascendantName": "Ashvins",
+      "story": "Quatrième frère Pandava, jumeau de Sahadeva",
+      "description": "Réputé le plus beau des Pandava, il excelle dans le dressage des chevaux et le maniement de l'épée ; il passe la dernière année d'exil déguisé en palefrenier.",
+      "popularCulture": "Aru Shah",
+      "clue": "Pandava jumeau, maître des chevaux",
+      "difficulty": 3,
+      "tags": "Animal, Humain"
+    },
+    {
+      "id": 503,
+      "name": "Sahadeva",
+      "mythology": "Hindouisme",
+      "race": "Heroes",
+      "ascendantName": "Ashvins",
+      "story": "Cinquième et plus jeune frère Pandava, jumeau de Nakula",
+      "description": "Versé dans l'astrologie, il connaissait d'avance l'issue de la guerre sans pouvoir la révéler ; il passe la dernière année d'exil comme gardien de troupeaux.",
+      "popularCulture": "Aru Shah",
+      "clue": "Plus jeune des Pandava, le plus sage",
+      "difficulty": 3,
+      "tags": "Humain, Prophétie, Sagesse"
+    },
+    {
+      "id": 504,
+      "name": "Urvashi",
+      "mythology": "Hindouisme",
+      "race": "Monster",
+      "monsterType": "Nymphe céleste",
+      "description": "Danseuse la plus gracieuse de la cour d'Indra, elle épouse le roi mortel Pururavas à condition de ne jamais le voir nu, et le quitte lorsque cette promesse est rompue.",
+      "popularCulture": "Aru Shah",
+      "clue": "Apsara, danseuse céleste de la cour d'Indra",
+      "difficulty": 3,
+      "tags": "Amour, Arts, Ciel"
+    },
+    {
+      "id": 505,
+      "name": "Apsaras",
+      "mythology": "Hindouisme",
+      "race": "Monster",
+      "monsterType": "Nymphe céleste",
+      "description": "Nées du barattage de l'océan de lait, ces danseuses du paradis d'Indra sont souvent envoyées pour détourner les sages de leurs austérités.",
+      "popularCulture": "Aru Shah",
+      "clue": "Nymphes célestes, danseuses des dieux",
+      "difficulty": 2,
+      "tags": "Arts, Ciel, Eau"
+    },
+    {
+      "id": 506,
+      "name": "Jambavan",
+      "mythology": "Hindouisme",
+      "race": "Monster",
+      "monsterType": "Ours",
+      "description": "Né de Brahma, il conseille l'armée de Rama et rappelle à Hanuman ses pouvoirs oubliés pour qu'il bondisse jusqu'à Lanka ; il affronte plus tard Krishna en duel pendant vingt-huit jours.",
+      "popularCulture": "Aru Shah",
+      "clue": "Roi des ours, allié de Rama",
+      "difficulty": 3,
+      "tags": "Animal, Royauté, Sagesse"
+    },
+    {
+      "id": 507,
+      "name": "Nagas",
+      "mythology": "Hindouisme",
+      "race": "Monster",
+      "monsterType": "Naga",
+      "description": "Mi-humains mi-serpents vivant dans des palais souterrains ou sous les eaux, ils gardent trésors et joyaux, et sont à la fois redoutés et vénérés.",
+      "popularCulture": "Aru Shah",
+      "clue": "Peuple serpent hindou",
+      "difficulty": 1,
+      "tags": "Animal, Eau, Gardien, Richesse"
+    },
+    {
+      "id": 508,
+      "name": "Uloopi",
+      "mythology": "Hindouisme",
+      "race": "Monster",
+      "monsterType": "Naga",
+      "description": "Princesse naga, elle épouse Arjuna pendant son exil et le ramène plus tard à la vie grâce à un joyau magique, après qu'il a été tué par son propre fils.",
+      "popularCulture": "Aru Shah",
+      "clue": "Princesse naga, épouse d'Arjuna",
+      "difficulty": 3,
+      "tags": "Amour, Eau, Guérison"
+    },
+    {
+      "id": 509,
+      "name": "Takshaka",
+      "mythology": "Hindouisme",
+      "race": "Monster",
+      "monsterType": "Naga",
+      "description": "Il tue d'une morsure le roi Parikshit, petit-fils d'Arjuna ; pour se venger, le fils du roi organise un grand sacrifice destiné à jeter tous les serpents dans le feu.",
+      "popularCulture": "Aru Shah",
+      "clue": "Roi des nagas, meurtrier du roi Parikshit",
+      "difficulty": 3,
+      "tags": "Animal, Mort, Royauté"
+    },
+    {
+      "id": 510,
+      "name": "Surasa",
+      "mythology": "Hindouisme",
+      "race": "Monster",
+      "monsterType": "Naga",
+      "description": "Envoyée par les dieux pour éprouver Hanuman lors de son bond vers Lanka, elle exige de le dévorer ; il grandit sans cesse, puis rapetisse d'un coup pour entrer dans sa bouche et en ressortir.",
+      "popularCulture": "Aru Shah",
+      "clue": "Mère des nagas qui barre la route d'Hanuman",
+      "difficulty": 3,
+      "tags": "Animal, Eau, Ruse"
+    },
+    {
+      "id": 511,
+      "name": "Rakshasas",
+      "mythology": "Hindouisme",
+      "race": "Monster",
+      "monsterType": "Rakshasa",
+      "description": "Métamorphes cannibales qui rôdent la nuit, ils profanent les sacrifices et dévorent les hommes ; leur plus célèbre roi est Ravana, souverain de Lanka.",
+      "popularCulture": "Aru Shah",
+      "clue": "Démons hindous mangeurs d'hommes",
+      "difficulty": 2,
+      "tags": "Magie, Mort, Nuit"
+    },
+    {
+      "id": 512,
+      "name": "Surpanakha",
+      "mythology": "Hindouisme",
+      "race": "Monster",
+      "monsterType": "Rakshasa",
+      "description": "Après avoir tenté de séduire Rama puis son frère Lakshmana, elle a le nez tranché par ce dernier ; c'est pour la venger que Ravana enlève Sita.",
+      "popularCulture": "Aru Shah",
+      "clue": "Démone, sœur de Ravana",
+      "difficulty": 3,
+      "tags": "Amour, Ruse"
+    },
+    {
+      "id": 513,
+      "name": "Asuras",
+      "mythology": "Hindouisme",
+      "race": "Monster",
+      "monsterType": "Asura",
+      "description": "Demi-frères et rivaux des dieux, ils s'allient à eux pour baratter l'océan de lait, mais sont privés par la ruse du nectar d'immortalité qui en sort.",
+      "popularCulture": "Aru Shah",
+      "clue": "Ennemis jurés des dieux hindous",
+      "difficulty": 2,
+      "tags": "Guerre, Ruse"
+    },
+    {
+      "id": 514,
       "name": "Ishtar",
       "mythology": "Mésopotamienne",
       "race": "God",
       "domain": "Déesse de l'Amour et de la Guerre",
       "description": "Elle descend au royaume des morts pour tenter d'en reprendre le contrôle et doit se dépouiller d'un vêtement à chacune des sept portes qu'elle franchit.",
-      "popularCulture": "Smite, Smite 2",
+      "popularCulture": "Smite, Smite 2, Sikander Aziz",
       "clue": "Déesse de l'Amour et de la Guerre",
       "difficulty": 2,
       "tags": "Amour, Guerre, Mort, Royauté"
     },
     {
-      "id": 485,
+      "id": 515,
       "name": "Tiamat",
       "mythology": "Mésopotamienne",
       "race": "Monster",
       "domain": "Dragon Divin des Eau Primordial et du Chaos",
       "monsterType": "Dragon Primordial",
       "description": "Dragon Divin qui possède 5 têtes",
-      "popularCulture": "Smite, Donjons & Dragons",
+      "popularCulture": "Smite, Donjons & Dragons, Sikander Aziz",
       "clue": "Dragon Divin",
       "difficulty": 2,
       "tags": "Animal, Eau"
     },
     {
-      "id": 486,
+      "id": 516,
       "name": "Marduk",
       "mythology": "Mésopotamienne",
       "race": "God",
@@ -6232,7 +6600,7 @@
       "tags": "Eau, Création"
     },
     {
-      "id": 487,
+      "id": 517,
       "name": "Enlil",
       "mythology": "Mésopotamienne",
       "race": "God",
@@ -6244,32 +6612,32 @@
       "tags": "Ciel, Royauté"
     },
     {
-      "id": 488,
+      "id": 518,
       "name": "Nergal",
       "mythology": "Mésopotamienne",
       "race": "God",
       "domain": "Dieu de la Guerre, de la Peste et du Monde Souterrain",
       "description": "Souverain du monde souterrain qu'il partage avec son épouse Ereshkigal, il répand aussi la guerre et la maladie sur le monde des vivants.",
-      "popularCulture": "Smite",
+      "popularCulture": "Smite, Sikander Aziz",
       "clue": "Dieu de la Guerre, de la Peste et du Monde Souterrain",
       "difficulty": 3,
       "tags": "Guerre, Mort"
     },
     {
-      "id": 489,
+      "id": 519,
       "name": "Gilgamesh",
       "mythology": "Mésopotamienne",
       "race": "Heroes",
       "domain": null,
       "story": "Héros légendaire de Sumer, recherche l'immortalité après la mort d'Enkidou",
       "description": "Roi aux deux tiers divin, il part en quête d'une plante d'immortalité après avoir perdu son compagnon le plus proche, avant de se résigner à sa condition mortelle.",
-      "popularCulture": "Smite, Smite 2, Final Fantasy, Fate",
+      "popularCulture": "Smite, Smite 2, Final Fantasy, Fate, Sikander Aziz",
       "clue": "Héros légendaire de Sumer, recherche l'immortalité après la mort d'Enkidou",
       "difficulty": 2,
       "tags": "Humain, Mort, Royauté"
     },
     {
-      "id": 490,
+      "id": 520,
       "name": "Anu",
       "mythology": "Mésopotamienne",
       "race": "God",
@@ -6280,7 +6648,7 @@
       "tags": "Ciel, Royauté"
     },
     {
-      "id": 491,
+      "id": 521,
       "name": "Enki",
       "mythology": "Mésopotamienne",
       "race": "God",
@@ -6291,7 +6659,7 @@
       "tags": "Eau, Magie, Sagesse"
     },
     {
-      "id": 492,
+      "id": 522,
       "name": "Shamash",
       "mythology": "Mésopotamienne",
       "race": "God",
@@ -6303,7 +6671,7 @@
       "tags": "Jour, Justice, Soleil"
     },
     {
-      "id": 493,
+      "id": 523,
       "name": "Sin",
       "mythology": "Mésopotamienne",
       "race": "God",
@@ -6314,19 +6682,19 @@
       "tags": "Ciel, Lune, Nuit"
     },
     {
-      "id": 494,
+      "id": 524,
       "name": "Ereshkigal",
       "mythology": "Mésopotamienne",
       "race": "God",
       "domain": "Reine des Enfers",
       "description": "Souveraine du monde des morts dont nul ne revient, elle fit mettre à mort sa sœur Ishtar lorsque celle-ci osa descendre dans son royaume.",
-      "popularCulture": "Fate",
+      "popularCulture": "Fate, Sikander Aziz",
       "clue": "Reine des Enfers, sœur d'Ishtar",
       "difficulty": 2,
       "tags": "Mort, Ombres, Royauté"
     },
     {
-      "id": 495,
+      "id": 525,
       "name": "Enkidou",
       "mythology": "Mésopotamienne",
       "race": "Heroes",
@@ -6338,7 +6706,7 @@
       "tags": "Animal, Humain"
     },
     {
-      "id": 496,
+      "id": 526,
       "name": "Humbaba",
       "mythology": "Mésopotamienne",
       "race": "Monster",
@@ -6346,12 +6714,62 @@
       "monsterType": "Géant",
       "killer": "Gilgamesh",
       "description": "Placé par Enlil pour garder la forêt des Cèdres, ce géant au visage monstrueux et au souffle de feu fut vaincu et décapité par Gilgamesh et Enkidou.",
+      "popularCulture": "Sikander Aziz",
       "clue": "Gardien de la forêt des Cèdres",
       "difficulty": 3,
       "tags": "Feu, Gardien"
     },
     {
-      "id": 497,
+      "id": 527,
+      "name": "Lamassu",
+      "mythology": "Mésopotamienne",
+      "race": "Monster",
+      "monsterType": "Taureau ailé à tête d'homme",
+      "description": "Ses statues colossales gardaient les portes des palais assyriens ; dotées de cinq pattes, elles semblent immobiles vues de face et en marche vues de profil. Une paire venue du palais de Sargon II à Khorsabad est exposée au Louvre.",
+      "popularCulture": "Sikander Aziz",
+      "clue": "Gardien ailé à tête d'homme des palais assyriens",
+      "difficulty": 2,
+      "tags": "Animal, Gardien"
+    },
+    {
+      "id": 528,
+      "name": "Rabisu",
+      "mythology": "Mésopotamienne",
+      "race": "Monster",
+      "monsterType": "Démon",
+      "description": "Son nom akkadien signifie « celui qui guette » : tapi près des seuils, des puits et des recoins sombres, il bondit sur les passants pour leur apporter maladie ou malheur. On rapproche souvent de lui le péché « tapi à la porte » de la Genèse.",
+      "popularCulture": "Sikander Aziz",
+      "clue": "Démon tapi près des portes",
+      "difficulty": 3,
+      "tags": "Gardien, Ombres"
+    },
+    {
+      "id": 529,
+      "name": "Ninurta",
+      "mythology": "Mésopotamienne",
+      "race": "God",
+      "domain": "Dieu de la guerre, de la chasse et de l'agriculture",
+      "fatherName": "Enlil",
+      "description": "Champion des dieux armé de sa massue parlante Sharur, il terrasse le démon Asag et son armée de pierres, puis reprend à l'oiseau Anzu la Tablette des Destinées volée à son père.",
+      "popularCulture": "Sikander Aziz",
+      "clue": "Dieu mésopotamien de la guerre, vainqueur d'Anzu",
+      "difficulty": 3,
+      "tags": "Chasse, Fertilité, Guerre"
+    },
+    {
+      "id": 530,
+      "name": "Dumuzi",
+      "mythology": "Mésopotamienne",
+      "race": "God",
+      "domain": "Dieu des bergers et de la végétation",
+      "description": "Époux d'Ishtar, il est livré aux démons des Enfers pour prendre sa place lorsqu'elle en revient ; sa sœur obtient de partager sa peine, chacun passant la moitié de l'année sous terre, ce qui rythme les saisons.",
+      "popularCulture": "Sikander Aziz",
+      "clue": "Dieu berger, époux d'Ishtar",
+      "difficulty": 3,
+      "tags": "Amour, Animal, Fertilité, Mort"
+    },
+    {
+      "id": 531,
       "name": "Olorun",
       "mythology": "Yoruba",
       "race": "God",
@@ -6363,7 +6781,7 @@
       "tags": "Ciel, Création"
     },
     {
-      "id": 498,
+      "id": 532,
       "name": "Obatala",
       "mythology": "Yoruba",
       "race": "God",
@@ -6374,7 +6792,7 @@
       "tags": "Justice, Création"
     },
     {
-      "id": 499,
+      "id": 533,
       "name": "Yemoja",
       "mythology": "Yoruba",
       "race": "God",
@@ -6386,7 +6804,7 @@
       "tags": "Eau, Fertilité"
     },
     {
-      "id": 500,
+      "id": 534,
       "name": "Shango",
       "mythology": "Yoruba",
       "race": "God",
@@ -6398,7 +6816,7 @@
       "tags": "Foudre, Justice, Royauté"
     },
     {
-      "id": 501,
+      "id": 535,
       "name": "Ogun",
       "mythology": "Yoruba",
       "race": "God",
@@ -6409,7 +6827,7 @@
       "tags": "Artisanat, Chasse, Guerre"
     },
     {
-      "id": 502,
+      "id": 536,
       "name": "Eshu",
       "mythology": "Yoruba",
       "race": "God",
@@ -6420,7 +6838,7 @@
       "tags": "Messager, Ruse"
     },
     {
-      "id": 503,
+      "id": 537,
       "name": "Oshun",
       "mythology": "Yoruba",
       "race": "God",
@@ -6431,7 +6849,7 @@
       "tags": "Amour, Eau, Fertilité"
     },
     {
-      "id": 504,
+      "id": 538,
       "name": "Oya",
       "mythology": "Yoruba",
       "race": "God",
@@ -6442,7 +6860,7 @@
       "tags": "Foudre, Mort, Vent"
     },
     {
-      "id": 505,
+      "id": 539,
       "name": "Orunmila",
       "mythology": "Yoruba",
       "race": "God",
@@ -6453,7 +6871,7 @@
       "tags": "Destin, Prophétie, Sagesse"
     },
     {
-      "id": 506,
+      "id": 540,
       "name": "Quetzalcóatl",
       "mythology": "Aztèque",
       "race": "God",
@@ -6465,7 +6883,7 @@
       "tags": "Animal, Mort, Vent"
     },
     {
-      "id": 507,
+      "id": 541,
       "name": "Tlaloc",
       "mythology": "Aztèque",
       "race": "God",
@@ -6477,7 +6895,7 @@
       "tags": "Eau, Foudre"
     },
     {
-      "id": 508,
+      "id": 542,
       "name": "Huitzilopochtli",
       "mythology": "Aztèque",
       "race": "God",
@@ -6489,7 +6907,7 @@
       "tags": "Guerre, Soleil"
     },
     {
-      "id": 509,
+      "id": 543,
       "name": "Tezcatlipoca",
       "mythology": "Aztèque",
       "race": "God",
@@ -6500,7 +6918,7 @@
       "tags": "Destin, Magie, Nuit, Ruse"
     },
     {
-      "id": 510,
+      "id": 544,
       "name": "Xipe Totec",
       "mythology": "Aztèque",
       "race": "God",
@@ -6511,7 +6929,7 @@
       "tags": "Fertilité, Nature"
     },
     {
-      "id": 511,
+      "id": 545,
       "name": "Mictlantecuhtli",
       "mythology": "Aztèque",
       "race": "God",
@@ -6522,7 +6940,7 @@
       "tags": "Mort"
     },
     {
-      "id": 512,
+      "id": 546,
       "name": "Coatlicue",
       "mythology": "Aztèque",
       "race": "God",
@@ -6533,7 +6951,7 @@
       "tags": "Animal, Fertilité, Terre"
     },
     {
-      "id": 513,
+      "id": 547,
       "name": "Artio",
       "mythology": "Celtique Gauloise",
       "race": "God",
@@ -6545,7 +6963,7 @@
       "tags": "Animal, Chasse"
     },
     {
-      "id": 514,
+      "id": 548,
       "name": "Morrigan",
       "mythology": "Celtique Gauloise",
       "race": "God",
@@ -6557,7 +6975,7 @@
       "tags": "Guerre, Mort"
     },
     {
-      "id": 515,
+      "id": 549,
       "name": "Cernunnos",
       "mythology": "Celtique Gauloise",
       "race": "God",
@@ -6569,7 +6987,7 @@
       "tags": "Animal, Fertilité"
     },
     {
-      "id": 516,
+      "id": 550,
       "name": "Moritasgus",
       "mythology": "Celtique Gauloise",
       "race": "God",
@@ -6581,7 +6999,7 @@
       "tags": "Guérison"
     },
     {
-      "id": 517,
+      "id": 551,
       "name": "Teutatès",
       "mythology": "Celtique Gauloise",
       "race": "God",
@@ -6592,7 +7010,7 @@
       "tags": "Guerre, Justice, Mort"
     },
     {
-      "id": 518,
+      "id": 552,
       "name": "Taranis",
       "mythology": "Celtique Gauloise",
       "race": "God",
@@ -6604,7 +7022,7 @@
       "tags": "Ciel, Guerre"
     },
     {
-      "id": 519,
+      "id": 553,
       "name": "Esus",
       "mythology": "Celtique Gauloise",
       "race": "God",
@@ -6616,7 +7034,7 @@
       "tags": "Commerce, Nature"
     },
     {
-      "id": 520,
+      "id": 554,
       "name": "Baba Yaga",
       "mythology": "Slave",
       "race": "God",
@@ -6628,7 +7046,7 @@
       "tags": "Chasse, Magie"
     },
     {
-      "id": 521,
+      "id": 555,
       "name": "Tchernobog",
       "mythology": "Slave",
       "race": "God",
@@ -6640,7 +7058,7 @@
       "tags": "Nuit, Soleil, Ombres"
     },
     {
-      "id": 522,
+      "id": 556,
       "name": "Perun",
       "mythology": "Slave",
       "race": "God",
@@ -6651,7 +7069,7 @@
       "tags": "Ciel, Foudre, Guerre"
     },
     {
-      "id": 523,
+      "id": 557,
       "name": "Veles",
       "mythology": "Slave",
       "race": "God",
@@ -6662,7 +7080,7 @@
       "tags": "Animal, Magie, Mort"
     },
     {
-      "id": 524,
+      "id": 558,
       "name": "Svarog",
       "mythology": "Slave",
       "race": "God",
@@ -6673,7 +7091,7 @@
       "tags": "Artisanat, Ciel, Feu"
     },
     {
-      "id": 525,
+      "id": 559,
       "name": "Dazhbog",
       "mythology": "Slave",
       "race": "God",
@@ -6685,7 +7103,7 @@
       "tags": "Jour, Richesse, Soleil"
     },
     {
-      "id": 526,
+      "id": 560,
       "name": "Mokosh",
       "mythology": "Slave",
       "race": "God",
@@ -6696,7 +7114,7 @@
       "tags": "Artisanat, Fertilité, Terre"
     },
     {
-      "id": 527,
+      "id": 561,
       "name": "Koschei",
       "mythology": "Slave",
       "race": "Monster",
@@ -6709,7 +7127,7 @@
       "tags": "Magie, Mort, Ruse"
     },
     {
-      "id": 528,
+      "id": 562,
       "name": "Baron Samedi",
       "mythology": "Vaudou",
       "race": "God",
@@ -6721,7 +7139,7 @@
       "tags": "Mort"
     },
     {
-      "id": 529,
+      "id": 563,
       "name": "Maman Brigitte",
       "mythology": "Vaudou",
       "race": "God",
@@ -6733,7 +7151,7 @@
       "tags": "Gardien, Mort"
     },
     {
-      "id": 530,
+      "id": 564,
       "name": "Pele",
       "mythology": "Hawaïenne",
       "race": "God",
@@ -6745,7 +7163,7 @@
       "tags": "Arts, Feu"
     },
     {
-      "id": 531,
+      "id": 565,
       "name": "Maui",
       "mythology": "Polynésienne",
       "race": "God",
@@ -6757,7 +7175,7 @@
       "tags": "Ruse, Soleil, Eau"
     },
     {
-      "id": 532,
+      "id": 566,
       "name": "Rangi",
       "mythology": "Polynésienne",
       "race": "God",
@@ -6768,7 +7186,7 @@
       "tags": "Ciel, Création, Eau"
     },
     {
-      "id": 533,
+      "id": 567,
       "name": "Papa",
       "mythology": "Polynésienne",
       "race": "God",
@@ -6779,7 +7197,7 @@
       "tags": "Création, Fertilité, Terre"
     },
     {
-      "id": 534,
+      "id": 568,
       "name": "Tāne",
       "mythology": "Polynésienne",
       "race": "God",
@@ -6792,7 +7210,7 @@
       "tags": "Animal, Création, Nature"
     },
     {
-      "id": 535,
+      "id": 569,
       "name": "Tangaroa",
       "mythology": "Polynésienne",
       "race": "God",
@@ -6805,7 +7223,7 @@
       "tags": "Animal, Création, Eau"
     },
     {
-      "id": 536,
+      "id": 570,
       "name": "Tū",
       "mythology": "Polynésienne",
       "race": "God",
@@ -6818,7 +7236,7 @@
       "tags": "Guerre"
     },
     {
-      "id": 537,
+      "id": 571,
       "name": "Rongo",
       "mythology": "Polynésienne",
       "race": "God",
@@ -6831,7 +7249,7 @@
       "tags": "Fertilité, Terre"
     },
     {
-      "id": 538,
+      "id": 572,
       "name": "Hina",
       "mythology": "Polynésienne",
       "race": "God",
@@ -6842,7 +7260,7 @@
       "tags": "Arts, Lune, Nuit"
     },
     {
-      "id": 539,
+      "id": 573,
       "name": "Sedna",
       "mythology": "Inuit",
       "race": "God",
@@ -6853,7 +7271,7 @@
       "tags": "Animal, Eau, Mort"
     },
     {
-      "id": 540,
+      "id": 574,
       "name": "Anningan",
       "mythology": "Inuit",
       "race": "God",
@@ -6864,7 +7282,7 @@
       "tags": "Ciel, Lune, Nuit"
     },
     {
-      "id": 541,
+      "id": 575,
       "name": "Malina",
       "mythology": "Inuit",
       "race": "God",
@@ -6875,7 +7293,7 @@
       "tags": "Ciel, Jour, Soleil"
     },
     {
-      "id": 542,
+      "id": 576,
       "name": "Nanook",
       "mythology": "Inuit",
       "race": "God",
@@ -6886,7 +7304,7 @@
       "tags": "Animal, Chasse"
     },
     {
-      "id": 543,
+      "id": 577,
       "name": "Pinga",
       "mythology": "Inuit",
       "race": "God",
@@ -6897,7 +7315,7 @@
       "tags": "Animal, Chasse, Mort"
     },
     {
-      "id": 544,
+      "id": 578,
       "name": "Sila",
       "mythology": "Inuit",
       "race": "God",
@@ -6908,7 +7326,7 @@
       "tags": "Ciel, Vent"
     },
     {
-      "id": 545,
+      "id": 579,
       "name": "Tekkeitsertok",
       "mythology": "Inuit",
       "race": "God",
@@ -6919,7 +7337,7 @@
       "tags": "Animal, Chasse"
     },
     {
-      "id": 546,
+      "id": 580,
       "name": "Tornarsuk",
       "mythology": "Inuit",
       "race": "God",
@@ -6930,7 +7348,7 @@
       "tags": "Gardien, Magie"
     },
     {
-      "id": 547,
+      "id": 581,
       "name": "Tanit",
       "mythology": "Amazighe",
       "race": "God",
@@ -6942,7 +7360,7 @@
       "tags": "Fertilité, Gardien, Lune"
     },
     {
-      "id": 548,
+      "id": 582,
       "name": "Ammon",
       "mythology": "Amazighe",
       "race": "God",
@@ -6954,7 +7372,7 @@
       "tags": "Animal, Prophétie, Soleil"
     },
     {
-      "id": 549,
+      "id": 583,
       "name": "Anzar",
       "mythology": "Amazighe",
       "race": "God",
@@ -6965,7 +7383,7 @@
       "tags": "Ciel, Eau, Fertilité"
     },
     {
-      "id": 550,
+      "id": 584,
       "name": "Ayyur",
       "mythology": "Amazighe",
       "race": "God",
@@ -6976,7 +7394,7 @@
       "tags": "Ciel, Lune, Nuit"
     },
     {
-      "id": 551,
+      "id": 585,
       "name": "Gurzil",
       "mythology": "Amazighe",
       "race": "God",
@@ -6988,7 +7406,7 @@
       "tags": "Animal, Guerre"
     },
     {
-      "id": 552,
+      "id": 586,
       "name": "Ifri",
       "mythology": "Amazighe",
       "race": "God",
@@ -6999,7 +7417,7 @@
       "tags": "Commerce, Gardien, Terre"
     },
     {
-      "id": 553,
+      "id": 587,
       "name": "Mastiman",
       "mythology": "Amazighe",
       "race": "God",
@@ -7010,7 +7428,7 @@
       "tags": "Guerre, Mort"
     },
     {
-      "id": 554,
+      "id": 588,
       "name": "Balance",
       "mythology": "Universelle",
       "race": "Zodiacal_Sign",
@@ -7022,7 +7440,7 @@
       "tags": "Destin"
     },
     {
-      "id": 555,
+      "id": 589,
       "name": "Bélier",
       "mythology": "Universelle",
       "race": "Zodiacal_Sign",
@@ -7034,7 +7452,7 @@
       "tags": "Destin, Feu"
     },
     {
-      "id": 556,
+      "id": 590,
       "name": "Cancer",
       "mythology": "Universelle",
       "race": "Zodiacal_Sign",
@@ -7046,7 +7464,7 @@
       "tags": "Destin, Eau, Nuit, Lune"
     },
     {
-      "id": 557,
+      "id": 591,
       "name": "Capricorne",
       "mythology": "Universelle",
       "race": "Zodiacal_Sign",
@@ -7058,7 +7476,7 @@
       "tags": "Animal, Destin, Terre"
     },
     {
-      "id": 558,
+      "id": 592,
       "name": "Gémeaux",
       "mythology": "Universelle",
       "race": "Zodiacal_Sign",
@@ -7070,7 +7488,7 @@
       "tags": "Destin"
     },
     {
-      "id": 559,
+      "id": 593,
       "name": "Licorne",
       "mythology": "Universelle",
       "race": "Monster",
@@ -7082,7 +7500,7 @@
       "tags": "Animal"
     },
     {
-      "id": 560,
+      "id": 594,
       "name": "Lion",
       "mythology": "Universelle",
       "race": "Zodiacal_Sign",
@@ -7094,7 +7512,7 @@
       "tags": "Destin, Feu, Royauté, Soleil"
     },
     {
-      "id": 561,
+      "id": 595,
       "name": "Poissons",
       "mythology": "Universelle",
       "race": "Zodiacal_Sign",
@@ -7106,7 +7524,7 @@
       "tags": "Destin, Eau"
     },
     {
-      "id": 562,
+      "id": 596,
       "name": "Sagittaire",
       "mythology": "Universelle",
       "race": "Zodiacal_Sign",
@@ -7118,7 +7536,7 @@
       "tags": "Animal, Destin, Feu"
     },
     {
-      "id": 563,
+      "id": 597,
       "name": "Scorpion",
       "mythology": "Universelle",
       "race": "Zodiacal_Sign",
@@ -7130,7 +7548,7 @@
       "tags": "Destin, Eau"
     },
     {
-      "id": 564,
+      "id": 598,
       "name": "Taureau",
       "mythology": "Universelle",
       "race": "Zodiacal_Sign",
@@ -7142,7 +7560,7 @@
       "tags": "Destin, Terre"
     },
     {
-      "id": 565,
+      "id": 599,
       "name": "Verseau",
       "mythology": "Universelle",
       "race": "Zodiacal_Sign",
@@ -7154,7 +7572,7 @@
       "tags": "Destin, Eau"
     },
     {
-      "id": 566,
+      "id": 600,
       "name": "Vierge",
       "mythology": "Universelle",
       "race": "Zodiacal_Sign",
@@ -7166,7 +7584,7 @@
       "tags": "Destin, Terre"
     },
     {
-      "id": 567,
+      "id": 601,
       "name": "Basilic",
       "mythology": "Européenne",
       "race": "Monster",
@@ -7178,7 +7596,7 @@
       "tags": "Animal, Arts, Royauté, Vent"
     },
     {
-      "id": 568,
+      "id": 602,
       "name": "Dragon",
       "mythology": "Européenne",
       "race": "Monster",
@@ -7190,7 +7608,7 @@
       "tags": "Animal"
     },
     {
-      "id": 569,
+      "id": 603,
       "name": "Drake",
       "mythology": "Européenne",
       "race": "Monster",
@@ -7201,7 +7619,7 @@
       "tags": "Animal, Gardien"
     },
     {
-      "id": 570,
+      "id": 604,
       "name": "Manticore",
       "mythology": "Européenne",
       "race": "Monster",
@@ -7213,7 +7631,7 @@
       "tags": "Animal"
     },
     {
-      "id": 571,
+      "id": 605,
       "name": "Wyvern",
       "mythology": "Européenne",
       "race": "Monster",
@@ -7225,7 +7643,7 @@
       "tags": "Animal"
     },
     {
-      "id": 572,
+      "id": 606,
       "name": "Amphiptère",
       "mythology": "Européenne",
       "race": "Monster",
@@ -7236,7 +7654,7 @@
       "tags": "Animal, Royauté, Sagesse"
     },
     {
-      "id": 573,
+      "id": 607,
       "name": "Cocatrix",
       "mythology": "Européenne",
       "race": "Monster",
@@ -7248,7 +7666,7 @@
       "tags": "Animal"
     },
     {
-      "id": 574,
+      "id": 608,
       "name": "Catoblépas",
       "mythology": "Européenne",
       "race": "Monster",
@@ -7260,7 +7678,7 @@
       "tags": "Animal, Mort"
     },
     {
-      "id": 575,
+      "id": 609,
       "name": "Kitsune",
       "mythology": "Japonaise",
       "race": "Monster",
@@ -7273,7 +7691,7 @@
       "listThemes": "Yokais"
     },
     {
-      "id": 576,
+      "id": 610,
       "name": "Yokai",
       "mythology": "Japonaise",
       "race": "Monster",
@@ -7285,7 +7703,7 @@
       "tags": "Animal"
     },
     {
-      "id": 577,
+      "id": 611,
       "name": "Bake Kujira",
       "mythology": "Japonaise",
       "race": "Monster",
@@ -7298,7 +7716,7 @@
       "listThemes": "Yokais"
     },
     {
-      "id": 578,
+      "id": 612,
       "name": "Kappa",
       "mythology": "Japonaise",
       "race": "Monster",
@@ -7310,7 +7728,7 @@
       "listThemes": "Yokais"
     },
     {
-      "id": 579,
+      "id": 613,
       "name": "Tanuki",
       "mythology": "Japonaise",
       "race": "Monster",
@@ -7323,7 +7741,7 @@
       "listThemes": "Yokais"
     },
     {
-      "id": 580,
+      "id": 614,
       "name": "Yamata no Orochi",
       "mythology": "Japonaise",
       "race": "Monster",
@@ -7336,7 +7754,7 @@
       "listThemes": "Yokais"
     },
     {
-      "id": 581,
+      "id": 615,
       "name": "Hinezumi",
       "mythology": "Japonaise",
       "race": "Monster",
@@ -7348,7 +7766,7 @@
       "listThemes": "Yokais"
     },
     {
-      "id": 582,
+      "id": 616,
       "name": "Danzaburou",
       "mythology": "Japonaise",
       "race": "Monster",
@@ -7360,7 +7778,7 @@
       "listThemes": "Yokais"
     },
     {
-      "id": 583,
+      "id": 617,
       "name": "Kuzenbo",
       "mythology": "Japonaise",
       "race": "Monster",
@@ -7372,7 +7790,7 @@
       "listThemes": "Yokais"
     },
     {
-      "id": 584,
+      "id": 618,
       "name": "Feu Follet",
       "mythology": "Française",
       "race": "Monster",
@@ -7383,7 +7801,7 @@
       "tags": "Feu, Mort"
     },
     {
-      "id": 585,
+      "id": 619,
       "name": "Tarasque",
       "mythology": "Française",
       "race": "Monster",
@@ -7395,7 +7813,7 @@
       "tags": "Animal"
     },
     {
-      "id": 586,
+      "id": 620,
       "name": "Vouivre",
       "mythology": "Française",
       "race": "Monster",
@@ -7406,7 +7824,7 @@
       "tags": "Animal"
     },
     {
-      "id": 587,
+      "id": 621,
       "name": "Wendigo",
       "mythology": "Amérindienne",
       "race": "Monster",
@@ -7418,7 +7836,7 @@
       "tags": "Animal"
     },
     {
-      "id": 588,
+      "id": 622,
       "name": "Wolpertinger",
       "mythology": "Bavaroise",
       "race": "Monster",
@@ -7429,7 +7847,7 @@
       "tags": "Animal"
     },
     {
-      "id": 589,
+      "id": 623,
       "name": "Rokh",
       "mythology": "Perse",
       "race": "Monster",
@@ -7441,7 +7859,7 @@
       "tags": "Animal, Eau"
     },
     {
-      "id": 590,
+      "id": 624,
       "name": "Ahura Mazda",
       "mythology": "Perse",
       "race": "God",
@@ -7452,7 +7870,7 @@
       "tags": "Création, Justice, Sagesse"
     },
     {
-      "id": 591,
+      "id": 625,
       "name": "Ahriman",
       "mythology": "Perse",
       "race": "God",
@@ -7464,7 +7882,7 @@
       "tags": "Mort, Ombres, Ruse"
     },
     {
-      "id": 592,
+      "id": 626,
       "name": "Mithra",
       "mythology": "Perse",
       "race": "God",
@@ -7475,7 +7893,7 @@
       "tags": "Jour, Justice, Soleil"
     },
     {
-      "id": 593,
+      "id": 627,
       "name": "Anahita",
       "mythology": "Perse",
       "race": "God",
@@ -7486,7 +7904,7 @@
       "tags": "Eau, Fertilité, Sagesse"
     },
     {
-      "id": 594,
+      "id": 628,
       "name": "Lilith",
       "mythology": "Abrahamique",
       "race": "Demon_Prince",
@@ -7498,7 +7916,7 @@
       "tags": "Nuit, Ruse"
     },
     {
-      "id": 595,
+      "id": 629,
       "name": "Lucifer",
       "mythology": "Abrahamique",
       "race": "Demon_Prince",
@@ -7510,7 +7928,7 @@
       "tags": "Ruse"
     },
     {
-      "id": 596,
+      "id": 630,
       "name": "Satan",
       "mythology": "Abrahamique",
       "race": "Demon_Prince",
@@ -7522,7 +7940,7 @@
       "tags": "Ruse"
     },
     {
-      "id": 597,
+      "id": 631,
       "name": "Asmodée",
       "mythology": "Abrahamique",
       "race": "Demon_Prince",
@@ -7534,7 +7952,7 @@
       "tags": "Animal, Chasse, Feu, Ruse"
     },
     {
-      "id": 598,
+      "id": 632,
       "name": "Bélial",
       "mythology": "Abrahamique",
       "race": "Demon_Prince",
@@ -7545,7 +7963,7 @@
       "tags": "Justice, Ruse"
     },
     {
-      "id": 599,
+      "id": 633,
       "name": "Gabriel",
       "mythology": "Abrahamique",
       "race": "Archangels",
@@ -7557,7 +7975,7 @@
       "tags": "Justice, Messager, Vent"
     },
     {
-      "id": 600,
+      "id": 634,
       "name": "Léviathan",
       "mythology": "Abrahamique",
       "race": "Demon_Prince",
@@ -7569,7 +7987,7 @@
       "tags": "Ruse"
     },
     {
-      "id": 601,
+      "id": 635,
       "name": "Michaël",
       "mythology": "Abrahamique",
       "race": "Archangels",
@@ -7581,7 +7999,7 @@
       "tags": "Gardien, Justice, Messager"
     },
     {
-      "id": 602,
+      "id": 636,
       "name": "Raphaël",
       "mythology": "Abrahamique",
       "race": "Archangels",
@@ -7593,7 +8011,7 @@
       "tags": "Gardien, Messager"
     },
     {
-      "id": 603,
+      "id": 637,
       "name": "Uriel",
       "mythology": "Abrahamique",
       "race": "Archangels",
@@ -7605,7 +8023,7 @@
       "tags": "Messager, Sagesse"
     },
     {
-      "id": 604,
+      "id": 638,
       "name": "Belphégor",
       "mythology": "Abrahamique",
       "race": "Demon_Prince",
@@ -7617,7 +8035,7 @@
       "tags": "Ruse"
     },
     {
-      "id": 605,
+      "id": 639,
       "name": "Jérémiel",
       "mythology": "Abrahamique",
       "race": "Archangels",
@@ -7628,7 +8046,7 @@
       "tags": "Messager"
     },
     {
-      "id": 606,
+      "id": 640,
       "name": "Mammon",
       "mythology": "Abrahamique",
       "race": "Demon_Prince",
@@ -7640,7 +8058,7 @@
       "tags": "Ruse, Richesse"
     },
     {
-      "id": 607,
+      "id": 641,
       "name": "Raguel",
       "mythology": "Abrahamique",
       "race": "Archangels",
@@ -7651,7 +8069,7 @@
       "tags": "Gardien, Justice, Messager"
     },
     {
-      "id": 608,
+      "id": 642,
       "name": "Sariel",
       "mythology": "Abrahamique",
       "race": "Archangels",
@@ -7662,7 +8080,7 @@
       "tags": "Gardien, Messager"
     },
     {
-      "id": 609,
+      "id": 643,
       "name": "Arthur",
       "mythology": "Arthurienne",
       "race": "Arthurian_Knight",
@@ -7677,7 +8095,7 @@
       "listThemes": "Chevaliers de la table ronde"
     },
     {
-      "id": 610,
+      "id": 644,
       "name": "Lancelot",
       "mythology": "Arthurienne",
       "race": "Arthurian_Knight",
@@ -7691,7 +8109,7 @@
       "listThemes": "Chevaliers de la table ronde"
     },
     {
-      "id": 611,
+      "id": 645,
       "name": "Merlin",
       "mythology": "Arthurienne",
       "race": "Arthurian_Knight",
@@ -7704,7 +8122,7 @@
       "tags": "Guerre, Magie, Royauté, Ruse"
     },
     {
-      "id": 612,
+      "id": 646,
       "name": "Uther",
       "mythology": "Arthurienne",
       "race": "Arthurian_Knight",
@@ -7717,7 +8135,7 @@
       "tags": "Eau, Guerre, Magie, Royauté"
     },
     {
-      "id": 613,
+      "id": 647,
       "name": "Caradoc",
       "mythology": "Arthurienne",
       "race": "Arthurian_Knight",
@@ -7730,7 +8148,7 @@
       "listThemes": "Chevaliers de la table ronde"
     },
     {
-      "id": 614,
+      "id": 648,
       "name": "Galahad",
       "mythology": "Arthurienne",
       "race": "Arthurian_Knight",
@@ -7744,7 +8162,7 @@
       "listThemes": "Chevaliers de la table ronde"
     },
     {
-      "id": 615,
+      "id": 649,
       "name": "Gauvain",
       "mythology": "Arthurienne",
       "race": "Arthurian_Knight",
@@ -7758,7 +8176,7 @@
       "listThemes": "Chevaliers de la table ronde"
     },
     {
-      "id": 616,
+      "id": 650,
       "name": "Guenièvre",
       "mythology": "Arthurienne",
       "race": "Arthurian_Knight",
@@ -7771,7 +8189,7 @@
       "tags": "Amour, Guerre, Royauté"
     },
     {
-      "id": 617,
+      "id": 651,
       "name": "Keu",
       "mythology": "Arthurienne",
       "race": "Arthurian_Knight",
@@ -7785,7 +8203,7 @@
       "listThemes": "Chevaliers de la table ronde"
     },
     {
-      "id": 618,
+      "id": 652,
       "name": "Mordred",
       "mythology": "Arthurienne",
       "race": "Arthurian_Knight",
@@ -7800,7 +8218,7 @@
       "tags": "Guerre, Royauté"
     },
     {
-      "id": 619,
+      "id": 653,
       "name": "Morgane",
       "mythology": "Arthurienne",
       "race": "Arthurian_Knight",
@@ -7813,7 +8231,7 @@
       "tags": "Guerre, Magie, Royauté"
     },
     {
-      "id": 620,
+      "id": 654,
       "name": "Perceval",
       "mythology": "Arthurienne",
       "race": "Arthurian_Knight",
@@ -7827,7 +8245,7 @@
       "listThemes": "Chevaliers de la table ronde"
     },
     {
-      "id": 621,
+      "id": 655,
       "name": "Yvain",
       "mythology": "Arthurienne",
       "race": "Arthurian_Knight",
@@ -7840,7 +8258,7 @@
       "listThemes": "Chevaliers de la table ronde"
     },
     {
-      "id": 622,
+      "id": 656,
       "name": "Bohort",
       "mythology": "Arthurienne",
       "race": "Arthurian_Knight",
@@ -7854,7 +8272,7 @@
       "listThemes": "Chevaliers de la table ronde"
     },
     {
-      "id": 623,
+      "id": 657,
       "name": "Iseult",
       "mythology": "Arthurienne",
       "race": "Arthurian_Knight",
@@ -7867,7 +8285,7 @@
       "tags": "Amour, Guerre, Mort, Royauté"
     },
     {
-      "id": 624,
+      "id": 658,
       "name": "Dame du Lac",
       "mythology": "Arthurienne",
       "race": "Arthurian_Knight",
@@ -7880,7 +8298,7 @@
       "tags": "Eau, Guerre, Magie, Royauté"
     },
     {
-      "id": 625,
+      "id": 659,
       "name": "Léodagan",
       "mythology": "Arthurienne",
       "race": "Arthurian_Knight",
@@ -7893,7 +8311,7 @@
       "tags": "Guerre, Royauté"
     },
     {
-      "id": 626,
+      "id": 660,
       "name": "Méléagant",
       "mythology": "Arthurienne",
       "race": "Arthurian_Knight",
@@ -7905,7 +8323,7 @@
       "tags": "Guerre, Mort, Royauté"
     },
     {
-      "id": 627,
+      "id": 661,
       "name": "Tristan",
       "mythology": "Arthurienne",
       "race": "Arthurian_Knight",
@@ -7917,6 +8335,335 @@
       "difficulty": 3,
       "tags": "Guerre, Royauté, Amour",
       "listThemes": "Chevaliers de la table ronde"
+    },
+    {
+      "id": 662,
+      "name": "Ungnyeo",
+      "mythology": "Coréenne",
+      "race": "Heroes",
+      "story": "Ourse devenue femme, mère du fondateur mythique de la Corée",
+      "description": "Restée enfermée dans une grotte à ne manger que de l'armoise et de l'ail, là où le tigre renonça, elle devient femme, épouse Hwanung, fils du dieu du ciel, et donne naissance à Dangun.",
+      "clue": "Femme-ourse, mère de Dangun",
+      "difficulty": 3,
+      "tags": "Animal, Fertilité, Humain"
+    },
+    {
+      "id": 663,
+      "name": "Gumiho",
+      "mythology": "Coréenne",
+      "race": "Monster",
+      "monsterType": "Renard",
+      "description": "Elle prend l'apparence d'une belle femme pour séduire les hommes et dévorer leur foie ou leur cœur ; selon certains contes, elle deviendrait humaine en s'abstenant de tuer pendant mille jours.",
+      "popularCulture": "Dragon Pearl",
+      "clue": "Renard coréen à neuf queues",
+      "difficulty": 2,
+      "tags": "Animal, Magie, Ruse"
+    },
+    {
+      "id": 664,
+      "name": "Dokkaebi",
+      "mythology": "Coréenne",
+      "race": "Monster",
+      "monsterType": "Gobelin",
+      "description": "Né d'objets usés abandonnés, comme un vieux balai, il adore la lutte et les farces ; sa massue magique fait apparaître tout ce qu'on lui demande.",
+      "popularCulture": "Dragon Pearl, The Last Fallen Star, Goblin",
+      "clue": "Gobelin farceur coréen",
+      "difficulty": 2,
+      "tags": "Magie, Richesse, Ruse"
+    },
+    {
+      "id": 665,
+      "name": "Haetae",
+      "mythology": "Coréenne",
+      "race": "Monster",
+      "monsterType": "Lion",
+      "description": "Ce lion cornu sait distinguer le juste du coupable ; ses statues gardent le palais de Gyeongbokgung, à Séoul, pour le protéger des incendies.",
+      "popularCulture": "The Last Fallen Star",
+      "clue": "Lion gardien qui protège du feu",
+      "difficulty": 3,
+      "tags": "Animal, Feu, Gardien, Justice"
+    },
+    {
+      "id": 666,
+      "name": "Mo-sin-a",
+      "mythology": "Taïwanaise",
+      "race": "Monster",
+      "monsterType": "Esprit",
+      "description": "Petit être velu à l'allure humaine, il égare les promeneurs dans les montagnes, enlève parfois des enfants et fait manger à ses victimes des insectes ou de la terre en leur faisant croire qu'il s'agit de festins ; une croyance semblable existe dans la province chinoise du Fujian.",
+      "clue": "Esprit des montagnes qui égare les promeneurs",
+      "difficulty": 3,
+      "tags": "Animal, Ruse, Terre"
+    },
+    {
+      "id": 667,
+      "name": "Nyame",
+      "mythology": "Akan",
+      "race": "God",
+      "domain": "Dieu du ciel, créateur suprême",
+      "description": "Il vivait autrefois tout près des hommes, mais une vieille femme qui pilait le foufou le heurtait sans cesse de son pilon : il s'éloigna alors dans les hauteurs du ciel.",
+      "popularCulture": "Tristan Strong",
+      "clue": "Dieu akan du ciel",
+      "difficulty": 3,
+      "tags": "Ciel, Création, Royauté"
+    },
+    {
+      "id": 668,
+      "name": "Anansi",
+      "mythology": "Akan",
+      "race": "God",
+      "domain": "Dieu-araignée des histoires et de la ruse",
+      "description": "Pour obtenir de Nyame toutes les histoires du monde, il capture par la ruse un python, un léopard, des frelons et un esprit de la forêt ; depuis, les contes portent son nom.",
+      "popularCulture": "Tristan Strong, American Gods",
+      "clue": "Araignée rusée, maîtresse des histoires",
+      "difficulty": 2,
+      "tags": "Animal, Arts, Ruse"
+    },
+    {
+      "id": 669,
+      "name": "Mmoatia",
+      "mythology": "Akan",
+      "race": "Monster",
+      "monsterType": "Esprit",
+      "description": "Hauts comme un enfant, les pieds tournés vers l'arrière, ils parlent en sifflant et connaissent les remèdes des plantes ; Anansi en piégea un avec une poupée enduite de gomme.",
+      "popularCulture": "Tristan Strong",
+      "clue": "Petits esprits akan de la forêt",
+      "difficulty": 3,
+      "tags": "Guérison, Nature, Ruse"
+    },
+    {
+      "id": 670,
+      "name": "Adze",
+      "mythology": "Akan",
+      "race": "Monster",
+      "monsterType": "Vampire",
+      "description": "Sous forme de luciole, il se glisse dans les maisons pour boire le sang des enfants ; capturé, il reprend forme humaine et peut posséder ses victimes.",
+      "popularCulture": "Serwa Boateng",
+      "clue": "Vampire qui prend la forme d'une luciole",
+      "difficulty": 3,
+      "tags": "Animal, Mort, Nuit"
+    },
+    {
+      "id": 671,
+      "name": "Obayifo",
+      "mythology": "Akan",
+      "race": "Monster",
+      "monsterType": "Sorcière vampire",
+      "description": "Femme en apparence ordinaire le jour, elle quitte son corps la nuit sous la forme d'une lueur pour sucer le sang des enfants et flétrir les récoltes.",
+      "popularCulture": "Serwa Boateng",
+      "clue": "Sorcière akan buveuse de sang",
+      "difficulty": 2,
+      "tags": "Magie, Mort, Nuit"
+    },
+    {
+      "id": 672,
+      "name": "Sasabonsam",
+      "mythology": "Akan",
+      "race": "Monster",
+      "monsterType": "Vampire",
+      "description": "Perché dans les arbres de la forêt, il laisse pendre ses longues jambes aux pieds crochus pour saisir les chasseurs qui passent dessous ; il a des dents de fer.",
+      "popularCulture": "Serwa Boateng",
+      "clue": "Monstre-vampire perché dans les arbres",
+      "difficulty": 3,
+      "tags": "Animal, Chasse, Mort"
+    },
+    {
+      "id": 673,
+      "name": "Llorona",
+      "mythology": "Mexicaine",
+      "race": "Monster",
+      "monsterType": "Esprit/Fantôme",
+      "description": "Après avoir noyé ses enfants dans un accès de folie ou de jalousie, elle erre au bord des rivières en gémissant « ¡Ay, mis hijos! » et emporterait les enfants qui traînent la nuit.",
+      "popularCulture": "Paola Santiago, La Malédiction de la Dame blanche",
+      "clue": "Fantôme qui pleure ses enfants",
+      "difficulty": 3,
+      "tags": "Eau, Mort, Nuit, Sentiments"
+    },
+    {
+      "id": 674,
+      "name": "Chupacabra",
+      "mythology": "Mexicaine",
+      "race": "Monster",
+      "monsterType": "Vampire",
+      "description": "Signalé pour la première fois à Porto Rico en 1995 puis au Mexique et dans le sud des États-Unis, on lui attribue la mort de bêtes retrouvées vidées de leur sang par de petites perforations.",
+      "popularCulture": "Paola Santiago, X-Files",
+      "clue": "Bête qui suce le sang des chèvres",
+      "difficulty": 1,
+      "tags": "Animal, Nuit"
+    },
+    {
+      "id": 675,
+      "name": "Lechuza",
+      "mythology": "Mexicaine",
+      "race": "Monster",
+      "monsterType": "Femme Oiseau",
+      "description": "Sorcière qui se change la nuit en chouette géante à visage de femme ; son cri annoncerait une mort prochaine.",
+      "popularCulture": "Paola Santiago",
+      "clue": "Sorcière-chouette",
+      "difficulty": 3,
+      "tags": "Animal, Magie, Mort, Nuit"
+    },
+    {
+      "id": 676,
+      "name": "Cucuy",
+      "mythology": "Mexicaine",
+      "race": "Monster",
+      "monsterType": "Croque-mitaine",
+      "description": "Caché sous les lits ou dans les placards, il emporte les enfants désobéissants qui refusent de dormir ; les parents l'évoquent jusque dans les berceuses.",
+      "popularCulture": "Paola Santiago",
+      "clue": "Croque-mitaine des enfants désobéissants",
+      "difficulty": 3,
+      "tags": "Nuit, Ombres"
+    },
+    {
+      "id": 677,
+      "name": "Ahogada",
+      "mythology": "Mexicaine",
+      "race": "Monster",
+      "monsterType": "Esprit/Fantôme",
+      "description": "Âme d'une femme morte noyée, elle hante rivières et lacs et cherche à attirer les vivants sous l'eau pour qu'ils partagent son sort, alors que les croyances préhispaniques promettaient aux noyés le paradis du dieu de la pluie.",
+      "popularCulture": "Paola Santiago",
+      "clue": "Esprit d'une noyée",
+      "difficulty": 3,
+      "tags": "Eau, Mort"
+    },
+    {
+      "id": 678,
+      "name": "Ntxwj Nyoog",
+      "mythology": "Hmong",
+      "race": "God",
+      "domain": "Seigneur des démons et de la mort",
+      "description": "Seigneur de l'autre monde, il faisait mourir les hommes plus vite qu'ils ne naissaient, si bien que le créateur Saub envoya sur terre le guérisseur Shee Yee ; pour se venger, il enleva le fils du chaman et l'emmena dans le monde souterrain.",
+      "clue": "Seigneur hmong des démons",
+      "difficulty": 3,
+      "tags": "Mort, Ombres"
+    },
+    {
+      "id": 679,
+      "name": "Xob",
+      "mythology": "Hmong",
+      "race": "God",
+      "domain": "Dieu du tonnerre",
+      "description": "Né, selon un récit, de l'un des douze œufs de la Mère Papillon, il foudroie ceux qui font du tort aux autres ; capturé un jour et suspendu au-dessus d'un feu pour sécher, il s'échappa dans un tel fracas que le riz n'a plus jamais poussé aussi haut.",
+      "popularCulture": "Pahua and the Soul Stealer",
+      "clue": "Dieu hmong du tonnerre",
+      "difficulty": 3,
+      "tags": "Ciel, Foudre"
+    },
+    {
+      "id": 680,
+      "name": "Nyuj Vaj Tuam Teem",
+      "mythology": "Hmong",
+      "race": "God",
+      "domain": "Roi céleste, juge des âmes",
+      "description": "Assis sur un trône terrifiant derrière un grand bureau d'écriture, il délivre aux âmes une « licence de vie » : selon leur conduite, elles renaissent chez les vivants ou restent dans l'autre monde ; cette figure dériverait de l'Empereur de Jade taoïste.",
+      "clue": "Roi céleste hmong qui juge les âmes",
+      "difficulty": 3,
+      "tags": "Destin, Justice, Mort, Royauté"
+    },
+    {
+      "id": 681,
+      "name": "Shee Yee",
+      "mythology": "Hmong",
+      "race": "Heroes",
+      "story": "Premier chaman, guérisseur légendaire du peuple hmong",
+      "description": "Envoyé sur terre par le créateur Saub pour soigner les maladies répandues par Ntxwj Nyoog, il est considéré comme le premier chaman ; en quittant les hommes, il leur laissa ses objets rituels pour qu'ils apprennent à guérir à leur tour.",
+      "popularCulture": "Pahua and the Soul Stealer",
+      "clue": "Chaman guerrier légendaire",
+      "difficulty": 3,
+      "tags": "Guérison, Guerre, Magie"
+    },
+    {
+      "id": 682,
+      "name": "Huab Tais Zaj",
+      "mythology": "Hmong",
+      "race": "Monster",
+      "monsterType": "Dragon",
+      "description": "Le plus ancien et le plus puissant des dragons vit dans un palais au fond de la mer, servi par des serviteurs en forme de poissons ; un conte célèbre raconte comment un jeune orphelin épouse sans le savoir sa fille, la princesse dragon.",
+      "popularCulture": "Pahua and the Soul Stealer",
+      "clue": "Empereur hmong des dragons",
+      "difficulty": 3,
+      "tags": "Animal, Eau, Royauté"
+    },
+    {
+      "id": 683,
+      "name": "Dab",
+      "mythology": "Hmong",
+      "race": "Monster",
+      "monsterType": "Esprit",
+      "description": "Les esprits de la maison protègent le foyer, tandis que les esprits sauvages des forêts et des rivières peuvent être bienveillants ou dangereux ; un dab offensé peut capturer l'âme d'un vivant et le rendre malade, et seul un chaman, guidé par ses esprits auxiliaires, peut aller la rechercher.",
+      "popularCulture": "Pahua and the Soul Stealer",
+      "clue": "Esprits de la nature hmong",
+      "difficulty": 2,
+      "tags": "Magie, Mort, Nature"
+    },
+    {
+      "id": 684,
+      "name": "Bakunawa",
+      "mythology": "Philippine",
+      "race": "Monster",
+      "monsterType": "Serpent-Dragon",
+      "description": "Ce serpent de mer géant aurait avalé six des sept lunes qui éclairaient autrefois le ciel ; lors des éclipses, on frappe des casseroles pour qu'il recrache la dernière.",
+      "clue": "Serpent de mer dévoreur de lune",
+      "difficulty": 3,
+      "tags": "Animal, Eau, Lune, Nuit"
+    },
+    {
+      "id": 685,
+      "name": "Tikbalang",
+      "mythology": "Philippine",
+      "race": "Monster",
+      "monsterType": "Mi-Homme Mi-Cheval",
+      "description": "Créature aux longues jambes et à tête de cheval, il égare les voyageurs en forêt ; retourner sa chemise briserait le sortilège, et qui lui arrache ses crins d'or peut le soumettre.",
+      "popularCulture": "Trese",
+      "clue": "Homme-cheval qui égare les voyageurs",
+      "difficulty": 3,
+      "tags": "Animal, Ruse"
+    },
+    {
+      "id": 686,
+      "name": "Kapre",
+      "mythology": "Philippine",
+      "race": "Monster",
+      "monsterType": "Géant",
+      "description": "Géant velu qui vit dans les grands arbres comme le balete, il trahit sa présence par l'odeur de son tabac ; farceur, il n'est pas forcément malveillant.",
+      "clue": "Géant philippin au gros cigare",
+      "difficulty": 3,
+      "tags": "Nature, Ruse"
+    },
+    {
+      "id": 687,
+      "name": "Aswang",
+      "mythology": "Philippine",
+      "race": "Monster",
+      "monsterType": "Goule métamorphe",
+      "description": "Humain ordinaire le jour, il se change la nuit en chien, en porc ou en oiseau noir pour dévorer les cadavres et s'attaquer aux femmes enceintes.",
+      "popularCulture": "Trese",
+      "clue": "Goule métamorphe",
+      "difficulty": 3,
+      "tags": "Animal, Magie, Mort, Nuit"
+    },
+    {
+      "id": 688,
+      "name": "Manananggal",
+      "mythology": "Philippine",
+      "race": "Monster",
+      "monsterType": "Vampire",
+      "description": "La nuit, elle sépare le haut de son corps, déploie des ailes de chauve-souris et part chasser ; du sel ou de l'ail répandu sur la moitié restée au sol l'empêche de se reconstituer avant l'aube.",
+      "popularCulture": "Trese",
+      "clue": "Vampire dont le buste s'envole",
+      "difficulty": 3,
+      "tags": "Animal, Mort, Nuit"
+    },
+    {
+      "id": 689,
+      "name": "Diwata",
+      "mythology": "Philippine",
+      "race": "Monster",
+      "monsterType": "Esprit",
+      "description": "Leur nom vient du sanscrit devata ; gardiens des forêts, des montagnes et des rivières, ils récompensent ceux qui respectent la nature et punissent ceux qui l'abîment. La plus célèbre, Maria Makiling, veille sur le mont qui porte son nom.",
+      "clue": "Esprits philippins gardiens de la nature",
+      "difficulty": 3,
+      "tags": "Gardien, Nature"
     }
   ],
   "places": [
@@ -8095,6 +8842,63 @@
       "description": "Ténèbres primordiales à l'entrée des Enfers",
       "placeType": "Enfers",
       "souls": "Toutes les âmes au passage vers les Enfers"
+    },
+    {
+      "id": 23,
+      "name": "Lanka",
+      "mythology": "Hindouisme",
+      "placeType": "Cité",
+      "description": "Cité d'or fortifiée sur une île, bâtie par l'architecte divin Vishvakarma ; Ravana l'arrache à son demi-frère Kubera, et Hanuman l'incendie avec sa queue enflammée.",
+      "inhabitants": "Rakshasas"
+    },
+    {
+      "id": 24,
+      "name": "Amaravati",
+      "mythology": "Hindouisme",
+      "placeType": "Cité",
+      "description": "Capitale du paradis de Svarga, bâtie par l'architecte divin Vishvakarma ; son entrée est gardée par Airavata, l'éléphant d'Indra, et ses jardins de Nandana, où se plaisent les apsaras, abritent l'arbre qui exauce les vœux.",
+      "inhabitants": "Dieux, Apsaras"
+    },
+    {
+      "id": 25,
+      "name": "Xibalba",
+      "mythology": "Maya",
+      "placeType": "Royaume des morts",
+      "description": "Monde souterrain du Popol Vuh, « lieu de la peur », gouverné par les seigneurs de la mort ; ses visiteurs doivent survivre à des maisons d'épreuves (obscurité, lames, froid, jaguars, chauves-souris, feu).",
+      "inhabitants": "Seigneurs de Xibalba",
+      "souls": "Âmes des morts"
+    },
+    {
+      "id": 26,
+      "name": "Mictlan",
+      "mythology": "Aztèque",
+      "placeType": "Royaume des morts",
+      "description": "Le plus profond des neuf niveaux du monde souterrain, où règnent Mictlantecuhtli et son épouse ; l'âme met quatre ans à l'atteindre, traversant un fleuve avec l'aide d'un chien, puis des montagnes qui s'entrechoquent et des vents tranchants comme des couteaux.",
+      "souls": "Âmes des morts de cause naturelle"
+    },
+    {
+      "id": 27,
+      "name": "Asamando",
+      "mythology": "Akan",
+      "placeType": "Royaume des morts",
+      "description": "Monde des ancêtres situé sous la terre, dont la déesse de la terre Asase Yaa garde l'entrée ; une vieille femme, Amokye, accueille les âmes à son seuil, et seules des funérailles accomplies selon les rites permettent au défunt de rejoindre les ancêtres.",
+      "souls": "Ancêtres (nsamanfo)"
+    },
+    {
+      "id": 28,
+      "name": "Dab Teb",
+      "mythology": "Hmong",
+      "placeType": "Royaume",
+      "description": "Monde des esprits, invisible aux humains, l'un des trois mondes avec le ciel et la terre des vivants ; en transe, le chaman y voyage accompagné de ses esprits auxiliaires pour retrouver les âmes égarées des malades.",
+      "inhabitants": "Esprits (dab), ancêtres"
+    },
+    {
+      "id": 29,
+      "name": "Zaj Teb",
+      "mythology": "Hmong",
+      "placeType": "Royaume",
+      "description": "Royaume des dragons situé au fond des eaux, où leur souverain Huab Tais Zaj règne dans un palais servi par des serviteurs en forme de poissons.",
+      "inhabitants": "Dragons"
     }
   ],
   "artifacts": [
@@ -8790,6 +9594,28 @@
       "clue": "Serpent de feu, arme du dieu aztèque du soleil et de la guerre",
       "difficulty": 3,
       "tags": "Feu, Soleil, Guerre, Animal"
+    },
+    {
+      "name": "Kalpavriksha",
+      "mythology": "Hindouisme",
+      "artifactType": "Artefact",
+      "ownerName": "Indra",
+      "power": "Arbre céleste qui exauce tous les vœux de celui qui s'abrite sous ses branches",
+      "story": "Apparu lors du barattage de l'océan de lait, il est planté dans le jardin d'Indra, au paradis céleste",
+      "clue": "Arbre divin qui exauce les vœux",
+      "difficulty": 3,
+      "tags": "Magie, Richesse"
+    },
+    {
+      "name": "Yeouiju",
+      "mythology": "Coréenne",
+      "artifactType": "Objet magique",
+      "ownerName": "Les dragons",
+      "power": "Perle qui exauce les vœux et confère une puissance créatrice, dont la maîtrise des éléments",
+      "story": "Les dragons coréens sont représentés la tenant dans leur griffe ; un imugi, serpent géant, doit en obtenir une pour devenir un véritable dragon",
+      "clue": "Perle magique tenue par les dragons coréens",
+      "difficulty": 3,
+      "tags": "Animal, Magie"
     }
   ]
 }
