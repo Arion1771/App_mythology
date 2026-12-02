@@ -70,7 +70,7 @@ object ListThemeCatalog {
         ListTheme.EntityTheme("mythologie_romaine", "Mythologie romaine", 10) {
             groupByRaceAlpha(it.filter { e -> e.mythology == "Romaine" })
         },
-        ListTheme.EntityTheme("mythologie_hindoue", "Mythologie hindoue", 3) {
+        ListTheme.EntityTheme("mythologie_hindoue", "Mythologie hindoue", 5) {
             groupByRaceAlpha(it.filter { e -> e.mythology == "Hindouisme" })
         },
         ListTheme.EntityTheme("mythologie_chinoise", "Mythologie chinoise", 5) {
@@ -79,8 +79,17 @@ object ListThemeCatalog {
         ListTheme.EntityTheme("mythologie_shinto", "Mythologie shinto", 3) {
             groupByRaceAlpha(it.filter { e -> e.mythology == "Shinto" })
         },
-        ListTheme.EntityTheme("mythologie_amerique_sud", "Mythologie d'Amérique du Sud", 3) {
+        ListTheme.EntityTheme("mythologie_amerique_sud", "Mythologie d'Amérique du Sud", 5) {
             groupByRaceAlpha(it.filter { e -> e.mythology in listOf("Maya", "Aztèque") })
+        },
+        ListTheme.EntityTheme("mythologie_polynesienne", "Mythologie polynésienne", 3) {
+            groupByRaceAlpha(it.filter { e -> e.mythology in listOf("Polynésienne", "Hawaïenne") })
+        },
+        ListTheme.EntityTheme("mythologie_inuit", "Mythologie inuit", 3) {
+            groupByRaceAlpha(it.filter { e -> e.mythology == "Inuit" })
+        },
+        ListTheme.EntityTheme("mythologie_amazighe", "Mythologie amazighe", 3) {
+            groupByRaceAlpha(it.filter { e -> e.mythology == "Amazighe" })
         },
         ListTheme.EntityTheme("dieux", "Dieux", 10) {
             groupByMythologyRanked(it, it.filter { e -> e.race == "God" })
