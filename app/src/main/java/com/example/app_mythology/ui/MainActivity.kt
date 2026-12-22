@@ -42,15 +42,66 @@ class MainActivity : AppCompatActivity() {
         R.id.placeListFragment,
     )
 
+    /**
+     * Numéro du fond `assets/background/background_<n>.jpg` de chaque écran.
+     * 1 : écrans dont les boutons (principaux ou de 200 dp) tiennent dans la
+     * dalle centrale. 2 à 7 : un fond par famille d'écrans dont la disposition
+     * ne tient pas dans la dalle. Tant qu'un fichier n'est pas déposé, l'écran
+     * garde le fond du thème choisi.
+     */
+    private val backgroundNumbers: Map<Int, Int> = buildMap {
+        listOf(
+            R.id.homeFragment, R.id.browseChoiceFragment, R.id.quizChoiceFragment,
+            R.id.qcmDomainChoiceFragment, R.id.classicDomainChoiceFragment,
+            R.id.quizPlaceChoiceFragment, R.id.duelModeChoiceFragment,
+            R.id.duelPlaceChoiceFragment,
+        ).forEach { put(it, 1) }
+        // Listes de consultation (recherche + filtre + liste).
+        listOf(R.id.entityListFragment, R.id.artifactListFragment, R.id.placeListFragment)
+            .forEach { put(it, 2) }
+        // Fiches détail.
+        listOf(R.id.entityDetailFragment, R.id.placeDetailFragment, R.id.artifactDetailFragment)
+            .forEach { put(it, 3) }
+        // Succès.
+        put(R.id.achievementsFragment, 4)
+        // Questions (QCM et Classique, quiz et duel).
+        listOf(
+            R.id.quizEntityQcmFragment, R.id.quizArtifactQcmFragment, R.id.quizEntityFragment,
+            R.id.quizArtifactFragment, R.id.duelQuestionClassicFragment, R.id.duelQuestionQcmFragment,
+        ).forEach { put(it, 5) }
+        // Jeux de lieux et de liste en cours (grille/liste + champ de saisie).
+        listOf(
+            R.id.quizYggdrasilFragment, R.id.quizRiversFragment, R.id.quizUnderworldFragment,
+            R.id.duelPlaceFragment, R.id.quizListFragment,
+        ).forEach { put(it, 6) }
+        // Choix à boutons classiques de 200 dp (difficulté, joueurs, questions,
+        // annonce) : tiennent dans la dalle, donc même fond que les menus.
+        listOf(
+            R.id.duelPlayerCountFragment, R.id.duelPoolChoiceFragment, R.id.duelAnnounceFragment,
+            R.id.duelDifficultyChoiceFragment, R.id.quizEntityQcmChoiceFragment,
+            R.id.quizArtifactQcmChoiceFragment, R.id.quizEntityChoiceFragment,
+            R.id.quizArtifactChoiceFragment,
+        ).forEach { put(it, 1) }
+        // Pages de lecture à défilement (résultats, noms, aides, thèmes Liste).
+        listOf(
+            R.id.duelPlayerNamesFragment, R.id.duelRecapFragment, R.id.quizEntityQcmResultFragment,
+            R.id.quizArtifactQcmResultFragment, R.id.quizEntityResultFragment,
+            R.id.quizArtifactResultFragment, R.id.duelResultFragment, R.id.duelHelpFragment,
+            R.id.quizHelpFragment, R.id.quizListChoiceFragment,
+        ).forEach { put(it, 7) }
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
 
-        // Fond appliqué une seule fois ici pour tous les écrans (les fragments
-        // restent transparents) : seul point à mettre à jour pour un futur
-        // sélecteur de thème.
-        findViewById<View>(R.id.main_root).background =
-            BackgroundAssets.load(this, BackgroundThemeManager.getSelected())
+        // Fond appliqué ici pour tous les écrans (les fragments restent
+        // transparents) : le thème choisi, sauf sur les écrans à trois boutons
+        // principaux qui reçoivent la dalle de pierre.
+        val mainRoot = findViewById<View>(R.id.main_root)
+        val selectedBackground = BackgroundAssets.load(this, BackgroundThemeManager.getSelected())
+        val numberedBackgrounds = HashMap<Int, android.graphics.drawable.Drawable?>()
+        mainRoot.background = selectedBackground
 
         // Bouton retour (plus d'ActionBar depuis V4.3.1) : passe par le
         // dispatcher système pour respecter les retours personnalisés des
@@ -67,6 +118,12 @@ class MainActivity : AppCompatActivity() {
             .findFragmentById(R.id.nav_host_fragment) as NavHostFragment
         navHost.navController.addOnDestinationChangedListener { _, destination, _ ->
             val isHome = destination.id == R.id.homeFragment
+            val number = backgroundNumbers[destination.id]
+            val wantedBackground = if (number == null) selectedBackground
+            else numberedBackgrounds.getOrPut(number) {
+                BackgroundAssets.loadNumbered(this, number) ?: selectedBackground
+            }
+            if (mainRoot.background !== wantedBackground) mainRoot.background = wantedBackground
             backButton.visibility = if (isHome) View.GONE else View.VISIBLE
             val inset = if (isHome || destination.id in selfInsetDestinations) 0 else backInset
             navHostView.setPadding(0, inset, 0, 0)

@@ -12,6 +12,11 @@ Two other files in this repository are worth knowing about: [CHANGELOG.md](CHANG
 
 ### Changes since the last release (V4.5.3)
 
+#### V4.6.0
+
+- New "stone slab" background on the home screen, the three-main-button menus (Browse, quiz choice, domains, Places quiz, Duel) and the button choice screens (difficulty, number of players, question type, Duel announcement); these buttons are now 200 dp wide to fit inside the slab
+- Numbered backgrounds ready to host a dedicated background per screen family (lists, detail sheets, achievements, questions, places and list games, reading pages)
+
 #### V4.5.10
 
 - "Mythologie hindoue" and "Mythologie d'Amérique du Sud" themes of the List quiz: 5 attempts allowed instead of 3, as these themes now exceed 20 entries
@@ -299,6 +304,11 @@ Trois types de quiz permettent de tester vos connaissances — Classique (un ind
 Deux autres fichiers du dépôt sont utiles à connaître : [CHANGELOG.md](CHANGELOG.md) retrace l'historique complet des versions du projet, et [Base.md](Base.md) est un inventaire complet, tenu à jour, de toutes les entités, tous les lieux et tous les artéfacts actuellement dans la base, ainsi que le catalogue des thèmes utilisés par le quiz Liste.
 
 ### Nouveautés depuis la dernière release (V4.5.3)
+
+#### V4.6.0
+
+- Nouveau fond « dalle de pierre » sur l'accueil, les menus à trois boutons principaux (Parcourir, choix du quiz, domaines, quiz Lieux, Duel) et les écrans de choix à boutons (difficulté, nombre de joueurs, type de questions, annonce du Duel) ; ces boutons passent à 200 dp de large pour tenir dans la dalle
+- Fonds numérotés prêts à accueillir un fond dédié par famille d'écrans (listes, fiches, succès, questions, jeux de lieux et de liste, pages de lecture)
 
 #### V4.5.10
 
