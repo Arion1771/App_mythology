@@ -2,6 +2,11 @@
 
 ## V4
 
+### V4.6.0
+
+- Nouveau fond « dalle de pierre » sur l'accueil, les menus à trois boutons principaux (Parcourir, choix du quiz, domaines, quiz Lieux, Duel) et les écrans de choix à boutons (difficulté, nombre de joueurs, type de questions, annonce du Duel) ; ces boutons passent à 200 dp de large pour tenir dans la dalle
+- Fonds numérotés prêts à accueillir un fond dédié par famille d'écrans (listes, fiches, succès, questions, jeux de lieux et de liste, pages de lecture)
+
 #### V4.5.10
 
 - Thèmes « Mythologie hindoue » et « Mythologie d'Amérique du Sud » du mode Liste : 5 essais autorisés au lieu de 3, ces thèmes dépassant désormais 20 entrées
