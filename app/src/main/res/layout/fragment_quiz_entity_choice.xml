@@ -9,19 +9,19 @@
         android:textColor="#FFEAEAEA" android:layout_marginBottom="48dp"/>
 
     <Button android:id="@+id/btn_level_easy"
-        android:layout_width="240dp" android:layout_height="56dp"
+        android:layout_width="200dp" android:layout_height="56dp"
         android:text="Facile"
         android:backgroundTint="#FF4CAF50" android:textColor="#FF1A1A1A"
         android:layout_marginBottom="20dp"/>
 
     <Button android:id="@+id/btn_level_medium"
-        android:layout_width="240dp" android:layout_height="56dp"
+        android:layout_width="200dp" android:layout_height="56dp"
         android:text="Moyen"
         android:backgroundTint="#FFFFC107" android:textColor="#FF1A1A1A"
         android:layout_marginBottom="20dp"/>
 
     <Button android:id="@+id/btn_level_hard"
-        android:layout_width="240dp" android:layout_height="56dp"
+        android:layout_width="200dp" android:layout_height="56dp"
         android:text="Difficile"
         android:backgroundTint="#FFFF5252" android:textColor="#FF1A1A1A"/>
 
