@@ -18,7 +18,16 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    // Les tests instrumentés tournent sur une installation dédiée (com.example.app_mythology.qa) :
+    // Gradle la désinstalle en fin de run, ce qui épargne l'installation et les données du joueur.
+    testBuildType = "qa"
+
     buildTypes {
+        create("qa") {
+            initWith(getByName("debug"))
+            applicationIdSuffix = ".qa"
+            matchingFallbacks += "debug"
+        }
         release {
             isMinifyEnabled = false
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
